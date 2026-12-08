@@ -36,13 +36,14 @@ export const metadata: Metadata = {
     default: "Concerts Archieve",
     template: "%s | Concerts Archieve",
   },
-  description: "Concert diary",
+  description: "Live-music log since 2011. Every show I’ve been to.",
   authors: [{ name: "Sergei Usachev" }],
   openGraph: {
     type: "website",
     locale: "ru_RU",
     siteName: "Concerts Archieve",
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
