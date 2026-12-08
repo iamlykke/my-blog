@@ -1,9 +1,9 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  ArrowUpRight, ChevronLeft, ChevronRight, Download, ListMusic, LogOut, PencilLine, Plus, Search, Trash2,
-} from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight, Download, ListMusic, LogOut, PencilLine, Plus, Search } from "lucide-react";
+import { SoftHeader } from "@/components/SoftHeader";
+import { Combobox } from "@/components/Combobox";
 import type { Concert } from "@/types";
 import type { SetlistEntry } from "@/lib/setlists";
 
@@ -73,8 +73,7 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
   }, [data]);
   const locations = useMemo(() => [...new Set(data.concerts.map((c) => c.location))].sort(), [data]);
 
-  const setVenue = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const venue = e.target.value;
+  const setVenue = (venue: string) => {
     const known = venues.find(([v]) => v === venue)?.[1];
     setForm((f) => ({ ...f, venue, location: f.location || known || "" }));
   };
@@ -135,134 +134,144 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
   const songCount = lines(form.songs).length;
 
   return (
-    <div className={`admin view-${view}`}>
-      <aside className="admin-list">
-        <div className="admin-list-head">
-          <h1>Админка</h1>
-          <div className="admin-row">
-            {!local && (
-              <form action="/api/auth/logout" method="post">
-                <button type="submit" className="admin-icon-btn" aria-label="Выйти" title="Выйти"><LogOut size={18} /></button>
-              </form>
-            )}
-            <button type="button" className="admin-btn primary" onClick={() => pick(null)}>
-              <Plus size={16} aria-hidden /> Новый
-            </button>
-          </div>
-        </div>
-        <label className="admin-search">
-          <Search size={18} aria-hidden />
-          <input placeholder="Артист, площадка или город" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Поиск" />
-        </label>
-        <div
-          className="admin-years" role="group" aria-label="Год"
-          onWheel={(e) => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) e.currentTarget.scrollLeft += e.deltaY; }}
-        >
-          {[null, ...years].map((y) => (
-            <button key={y ?? "all"} type="button" aria-pressed={year === y} onClick={() => setYear(y)}>
-              {y ?? "Все"}
-            </button>
-          ))}
-        </div>
-        <span className="admin-count">{list.length} концертов</span>
-        <ul>
-          {list.map((c) => {
-            const k = keyOf(c);
-            const s = data.setlists[k];
-            const [d, m] = c.date.split(".");
-            return (
-              <li key={k}>
-                <button type="button" className={k === selected && view === "edit" ? "active" : ""} onClick={() => pick(c)}>
-                  <span className="date"><b>{d}</b>{MONTHS[+m - 1]}</span>
-                  <span className="info">
-                    <span className="artist">{c.artist}</span>
-                    <span className="venue">{[c.venue, c.location.split(",")[0]].filter(Boolean).join(" · ")}</span>
-                  </span>
-                  <span className="flags">
-                    {s?.songs?.length ? <ListMusic size={16} aria-label="Сет-лист" /> : c.setlistUrl ? <ArrowUpRight size={16} className="muted" aria-label="Ссылка" /> : null}
-                    {s?.note && <PencilLine size={16} aria-label="Заметка" />}
-                    <ChevronRight size={18} className="chev" aria-hidden />
-                  </span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      </aside>
+    <div className={`soft admin view-${view}`}>
+      <SoftHeader current="/admin" />
 
-      <form className="admin-form" onSubmit={save}>
-        <div className="admin-edit-head">
+      <div className="admin-bar">
+        <h1>Админка</h1>
+        <div className="admin-row">
+          <button type="button" className="admin-btn primary" onClick={() => pick(null)}>
+            <Plus size={16} aria-hidden /> Новый концерт
+          </button>
+          {!local && (
+            <form action="/api/auth/logout" method="post">
+              <button type="submit" className="admin-btn ghost"><LogOut size={16} aria-hidden /> Выйти</button>
+            </form>
+          )}
+        </div>
+      </div>
+
+      <div className="admin-body">
+        <aside className="admin-list">
+          <label className="admin-search">
+            <Search size={18} aria-hidden />
+            <input placeholder="Артист, площадка или город" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Поиск" />
+          </label>
+          <div
+            className="admin-years" role="group" aria-label="Год"
+            onWheel={(e) => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) e.currentTarget.scrollLeft += e.deltaY; }}
+          >
+            {[null, ...years].map((y) => (
+              <button key={y ?? "all"} type="button" aria-pressed={year === y} onClick={() => setYear(y)}>
+                {y ?? "Все"}
+              </button>
+            ))}
+          </div>
+          <span className="admin-count">{list.length} концертов</span>
+          <ul>
+            {list.map((c) => {
+              const k = keyOf(c);
+              const s = data.setlists[k];
+              const [d, m] = c.date.split(".");
+              return (
+                <li key={k}>
+                  <button type="button" className={k === selected && view === "edit" ? "active" : ""} onClick={() => pick(c)}>
+                    <span className="date"><b>{d}</b>{MONTHS[+m - 1]}</span>
+                    <span className="info">
+                      <span className="artist">{c.artist}</span>
+                      <span className="venue">{[c.venue, c.location.split(",")[0]].filter(Boolean).join(" · ")}</span>
+                    </span>
+                    <span className="flags">
+                      {s?.songs?.length ? <ListMusic size={16} aria-label="Сет-лист" /> : c.setlistUrl ? <ArrowUpRight size={16} className="muted" aria-label="Ссылка" /> : null}
+                      {s?.note && <PencilLine size={16} aria-label="Заметка" />}
+                      <ChevronRight size={18} className="chev" aria-hidden />
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </aside>
+
+        <form className="admin-form" onSubmit={save}>
           <button type="button" className="admin-back" onClick={() => setView("list")}>
             <ChevronLeft size={18} aria-hidden /> Концерты
           </button>
-          {selected && (
-            <button type="button" className="admin-icon-btn danger" onClick={remove} aria-label="Удалить" title="Удалить">
-              <Trash2 size={18} />
-            </button>
-          )}
-        </div>
-        <div className="admin-title">
-          <span className="admin-title-date">{longDate(form.date) || "Новый концерт"}</span>
-          <h2>{form.artist || (selected ? "Концерт" : "Новый концерт")}</h2>
-        </div>
+          <div className="admin-title">
+            <span className="admin-title-date">{longDate(form.date) || "Новый концерт"}</span>
+            <h2>{form.artist || (selected ? "Концерт" : "Новый концерт")}</h2>
+          </div>
 
-        <fieldset className="admin-group admin-fields">
-          <label>Дата
-            <input
-              type="date" required
-              value={form.date ? iso(form.date) : ""}
-              onChange={(e) => setForm((f) => ({ ...f, date: e.target.value.split("-").reverse().join(".") }))}
+          <div className="admin-group admin-fields">
+            <label>
+              <span className="admin-field-label">Дата</span>
+              <input
+                type="date" required
+                value={form.date ? iso(form.date) : ""}
+                onChange={(e) => setForm((f) => ({ ...f, date: e.target.value.split("-").reverse().join(".") }))}
+              />
+            </label>
+            <label>
+              <span className="admin-field-label">Артист · хедлайнер первым, через запятую</span>
+              <input required value={form.artist} onChange={set("artist")} />
+            </label>
+            <Combobox
+              label="Площадка"
+              value={form.venue}
+              onChange={setVenue}
+              options={venues.map(([v, loc]) => ({ value: v, hint: loc }))}
+              createLabel="Новая площадка"
             />
-          </label>
-          <label>Артист · хедлайнер первым, через запятую
-            <input required value={form.artist} onChange={set("artist")} />
-          </label>
-          <label>Площадка · выбери или впиши новую
-            <input list="admin-venues" autoComplete="off" value={form.venue} onChange={setVenue} />
-          </label>
-          <label>Город, страна
-            <input list="admin-locations" autoComplete="off" required placeholder="Belgrade, Serbia" value={form.location} onChange={set("location")} />
-          </label>
-          <datalist id="admin-venues">
-            {venues.map(([v, loc]) => <option key={v} value={v}>{loc}</option>)}
-          </datalist>
-          <datalist id="admin-locations">
-            {locations.map((l) => <option key={l} value={l} />)}
-          </datalist>
-        </fieldset>
+            <Combobox
+              label="Город, страна"
+              required
+              placeholder="Belgrade, Serbia"
+              value={form.location}
+              onChange={(location) => setForm((f) => ({ ...f, location }))}
+              options={locations.map((l) => ({ value: l }))}
+              createLabel="Новый город"
+            />
+          </div>
 
-        <div className="admin-group admin-link">
-          <label>Ссылка на setlist.fm
-            <input type="url" inputMode="url" placeholder="https://www.setlist.fm/setlist/…" value={form.setlistUrl} onChange={set("setlistUrl")} />
-          </label>
-          <button type="button" className="admin-btn" disabled={!form.setlistUrl || !!busy} onClick={importFm}>
-            <Download size={16} aria-hidden /> {busy === "import" ? "Загружаю…" : "Загрузить треки"}
-          </button>
-        </div>
+          <div className="admin-group admin-link">
+            <label>
+              <span className="admin-field-label">Ссылка на setlist.fm</span>
+              <input type="url" inputMode="url" placeholder="https://www.setlist.fm/setlist/…" value={form.setlistUrl} onChange={set("setlistUrl")} />
+            </label>
+            <button type="button" className="admin-btn" disabled={!form.setlistUrl || !!busy} onClick={importFm}>
+              <Download size={16} aria-hidden /> {busy === "import" ? "Загружаю…" : "Загрузить треки"}
+            </button>
+          </div>
 
-        <div className="admin-group admin-setlist">
-          <label>
-            <span className="admin-label-row">Сет-лист · по треку на строку <span>{songCount || ""}</span></span>
-            <textarea rows={14} value={form.songs} onChange={set("songs")} />
-          </label>
-          <label>Энкор
-            <textarea className="encore" rows={5} value={form.encore} onChange={set("encore")} />
-          </label>
-        </div>
+          <div className="admin-group admin-setlist">
+            <label>
+              <span className="admin-field-label admin-label-row">Сет-лист · по треку на строку <span>{songCount || ""}</span></span>
+              <textarea rows={14} value={form.songs} onChange={set("songs")} />
+            </label>
+            <label>
+              <span className="admin-field-label">Энкор</span>
+              <textarea className="encore" rows={5} value={form.encore} onChange={set("encore")} />
+            </label>
+          </div>
 
-        <div className="admin-group">
-          <label>Заметка
-            <textarea rows={4} placeholder="Как всё прошло?" value={form.note} onChange={set("note")} />
-          </label>
-        </div>
+          <div className="admin-group">
+            <label>
+              <span className="admin-field-label">Заметка</span>
+              <textarea rows={4} placeholder="Как всё прошло?" value={form.note} onChange={set("note")} />
+            </label>
+          </div>
 
-        <div className="admin-savebar">
-          {status && <span className={`admin-status ${status.ok ? "ok" : "err"}`} role="status">{status.text}</span>}
-          <button type="submit" className="admin-btn primary big" disabled={!!busy}>
-            {busy === "save" ? "Сохраняю…" : local ? "Сохранить" : "Сохранить и опубликовать"}
-          </button>
-        </div>
-      </form>
+          <div className="admin-savebar">
+            {selected && (
+              <button type="button" className="admin-btn ghost danger" onClick={remove} disabled={!!busy}>Удалить концерт</button>
+            )}
+            {status && <span className={`admin-status ${status.ok ? "ok" : "err"}`} role="status">{status.text}</span>}
+            <button type="submit" className="admin-btn primary big" disabled={!!busy}>
+              {busy === "save" ? "Сохраняю…" : local ? "Сохранить" : "Сохранить и опубликовать"}
+            </button>
+          </div>
+        </form>
+      </div>
     </div>
   );
 }
