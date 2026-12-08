@@ -192,9 +192,10 @@ body:has(.soft) { background: #f4f4f5; }
 .soft-years button {
   position: relative; z-index: 1; flex: none; padding: 10px 16px; border-radius: 999px;
   font-size: 16px !important; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap;
-  color: var(--muted) !important; transition: color .35s ease;
+  color: var(--muted) !important; transition: color .35s ease, background-color .2s ease;
 }
 .soft-years button:hover { color: var(--text) !important; }
+.soft-years button:not(.active):hover { background: #e4e4e7 !important; }
 .soft-years button.active { color: #fff !important; }
 .soft-years-pill {
   position: absolute; left: 0; top: 8px; bottom: 8px; border-radius: 999px; background: var(--text); pointer-events: none;

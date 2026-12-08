@@ -37,7 +37,6 @@ export const metadata: Metadata = {
     template: "%s | Concerts Archieve",
   },
   description: "Live-music log since 2011. Every show I’ve been to.",
-  authors: [{ name: "Sergei Usachev" }],
   openGraph: {
     type: "website",
     locale: "ru_RU",
