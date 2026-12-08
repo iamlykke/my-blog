@@ -278,8 +278,10 @@ button.soft-show-row:hover, a.soft-show-row:hover { background: #fafafa; }
   .soft-select { flex: 1; width: auto; }
 }
 @media (max-width: 640px) {
-  .soft { gap: 16px; padding-top: 12px; }
-  .soft-header { padding: 6px 6px 6px 18px; }
+  .soft { gap: 12px; padding: 10px 10px 40px; }
+  .soft-hero { padding: 22px 20px; border-radius: var(--radius-md); gap: 24px; }
+  .soft-stats { gap: 8px; }
+  .soft-header { padding: 6px 6px 6px 16px; }
   .soft-nav { display: none; }
   .soft-menu-btn { display: inline-flex; }
   .soft-stats { grid-template-columns: repeat(2, 1fr); }
@@ -290,7 +292,7 @@ button.soft-show-row:hover, a.soft-show-row:hover { background: #fafafa; }
   .soft-select { flex: 1; }
   .soft-select { width: auto; }
   .soft-toolbar { margin-top: 16px; }
-  .soft-next { padding: 28px; border-radius: var(--radius-md); }
+  .soft-next { padding: 22px 20px; border-radius: var(--radius-md); }
   .soft-next { grid-template-columns: 1fr; grid-template-areas: "label" "date" "info" "btn"; gap: 16px; }
   .soft-next-btn { margin: 4px 0 0; }
   .soft-next-date .big { font-size: 44px; }
@@ -298,10 +300,10 @@ button.soft-show-row:hover, a.soft-show-row:hover { background: #fafafa; }
   .soft-years { gap: 2px; }
   .soft-years button { padding: 9px 14px; font-size: 15px !important; }
   .soft-years-arrow { width: 32px; height: 32px; }
-  .soft-header { position: sticky; top: 8px; z-index: 10; box-shadow: 0 4px 24px rgba(0,0,0,.06); }
+  .soft-header { position: sticky; top: 6px; z-index: 10; box-shadow: 0 4px 24px rgba(0,0,0,.06); }
   .soft-hero h1 { font-size: 52px; }
   .soft-hero p { font-size: 17px; }
-  .soft-show-row { gap: 14px; padding: 14px 16px 14px 14px; flex-wrap: wrap; }
+  .soft-show-row { gap: 14px; padding: 12px; flex-wrap: wrap; }
   .soft-date { width: 56px; height: 56px; }
   .soft-date .day { font-size: 20px; }
   .soft-artist { font-size: 17px; }
@@ -311,7 +313,8 @@ button.soft-show-row:hover, a.soft-show-row:hover { background: #fafafa; }
   .soft-tag { margin-left: 70px; }
   .soft-tag ~ .soft-tag { margin-left: 0; }
   .soft-chev { display: none; }
-  .soft-expanded { grid-template-columns: 1fr; padding: 4px 20px 24px; }
+  .soft-expanded { grid-template-columns: 1fr; padding: 4px 16px 20px; }
+  .soft-section-head, .soft-footer { padding-left: 6px; padding-right: 6px; }
 }
 
 /* ───────────── Map page ───────────── */
@@ -388,4 +391,11 @@ button.soft-show-row:hover, a.soft-show-row:hover { background: #fafafa; }
   .soft-map-head { padding: 24px 20px 12px; }
   .soft-map-head h1 { font-size: 36px; }
   .soft-map-list { padding: 0 6px 12px; }
+}
+
+@media (max-width: 640px) {
+  .soft-map-head { padding: 20px 16px 10px; }
+  .soft-map-list { padding: 0 4px 8px; }
+  .soft-map-city { padding: 12px; }
+  .soft-map-show { padding: 8px 12px; }
 }
