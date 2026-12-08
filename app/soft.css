@@ -246,6 +246,7 @@ button.soft-show-row:hover, a.soft-show-row:hover { background: #fafafa; }
 .soft-meta svg { flex: none; }
 .soft-meta .country { color: var(--faint); }
 .soft-meta .country::before { content: "·"; margin-right: 6px; }
+.soft-tags { display: flex; gap: 6px; flex: none; }
 .soft-tag { padding: 6px 12px; border-radius: 999px; background: var(--bg); color: var(--muted); font-size: 13px; font-weight: 500; flex: none; }
 .soft-tag.up { background: var(--accent-soft); color: var(--accent); }
 .soft-tag.fest { background: var(--text); color: #fff; }
@@ -306,8 +307,7 @@ button.soft-show-row:hover, a.soft-show-row:hover { background: #fafafa; }
   .soft-meta { font-size: 13px; }
   .soft-meta .country { display: none; }
   .soft-info { flex-basis: calc(100% - 70px); }
-  .soft-tag { margin-left: 70px; }
-  .soft-tag ~ .soft-tag { margin-left: 0; }
+  .soft-tags { margin-left: 70px; }
   .soft-chev { display: none; }
   .soft-expanded { grid-template-columns: 1fr; padding: 4px 20px 20px; }
   .soft-section-head, .soft-footer { padding-left: 6px; padding-right: 6px; }

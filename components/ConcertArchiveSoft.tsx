@@ -62,9 +62,13 @@ function ShowRow({ concert, today }: { concert: Concert; today: string }) {
           <span className="country">{getCountry(concert.location)}</span>
         </div>
       </div>
-      {concert.festival && <span className="soft-tag fest">Festival</span>}
-      {upcoming && <span className="soft-tag up">Upcoming</span>}
-      {canExpand && <span className="soft-tag">Setlist</span>}
+      {(concert.festival || upcoming || canExpand) && (
+        <span className="soft-tags">
+          {concert.festival && <span className="soft-tag fest">Festival</span>}
+          {upcoming && <span className="soft-tag up">Upcoming</span>}
+          {canExpand && <span className="soft-tag">Setlist</span>}
+        </span>
+      )}
       {canExpand && <ChevronRight size={20} className={`soft-chev ${open ? "open" : ""}`} aria-hidden />}
     </>
   );
