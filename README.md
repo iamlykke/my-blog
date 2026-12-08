@@ -43,7 +43,7 @@ npm install
 npm run dev
 ```
 
-Then open [http://localhost:3000](http://localhost:3000). No environment variables are needed.
+Then open [http://localhost:3000](http://localhost:3000). No environment variables are needed locally.
 
 ### Scripts
 
@@ -56,45 +56,31 @@ Then open [http://localhost:3000](http://localhost:3000). No environment variabl
 
 ## 📝 Adding a concert
 
-**1. Add an entry to [`content/concerts.json`](content/concerts.json):**
+Everything is edited in the admin at `/admin`: shows, setlists, notes.
 
-```json
-{ "date": "17.09.2023", "artist": "Blink-182, The Story So Far", "location": "London, UK", "venue": "The O2" }
-```
+- **Production:** sign in with GitHub (only the IDs in `ADMIN_GITHUB_ID`). Every save is a commit to `master` with `content/concerts.json` / `content/setlists.json`, Vercel redeploys in about a minute. Run `git pull` before working locally.
+- **Locally:** `npm run dev` → [localhost:3000/admin](http://localhost:3000/admin), no login, saves straight to the files. `/admin?login` previews the sign-in screen.
+- Paste a setlist.fm link and press **Загрузить треки** to pull the setlist (needs `SETLISTFM_API_KEY`).
+- **New city on the map.** Add its coordinates to [`lib/cityCoords.ts`](lib/cityCoords.ts): `"London": [51.5074, -0.1278],`
 
-- `date` uses the `DD.MM.YYYY` format. A future date puts the show under "Upcoming" automatically.
-- `venue` and `setlistUrl` are optional.
-
-**2. New city on the map.** If the city isn't listed yet, add its coordinates to [`lib/cityCoords.ts`](lib/cityCoords.ts):
-
-```ts
-"London": [51.5074, -0.1278],
-```
-
-**3. Setlist or note (optional)** in [`lib/setlists.ts`](lib/setlists.ts). The key is `"DD.MM.YYYY|Artist"` and must match the `date` and `artist` fields in `concerts.json` exactly:
-
-```ts
-"17.09.2023|Blink-182, The Story So Far": {
-  songs: ["Elevator", "All the Small Things"],
-  encore: ["Dammit"],
-  note: "Front row the whole night.",
-},
-```
-
-The comment at the top of that file has full instructions.
+Environment variables are listed in [`.env.example`](.env.example).
 
 ## 📁 Project structure
 
 ```
 ├── app/
 │   ├── page.tsx            # Home: the concert archive
-│   └── map/page.tsx        # Concert map
+│   ├── map/page.tsx        # Concert map
+│   └── admin/page.tsx      # Admin (GitHub sign-in in production)
 ├── components/             # UI components
 ├── content/concerts.json   # Concert data
+├── content/setlists.json   # Setlists and notes, keyed "DD.MM.YYYY|Artist"
 ├── lib/
 │   ├── concerts.ts         # Sorting and grouping
 │   ├── cityCoords.ts       # City coordinates
-│   └── setlists.ts         # Setlists and notes
+│   ├── setlists.ts         # Setlist lookup
+│   ├── auth.ts             # GitHub sign-in session for /admin
+│   └── adminStore.ts       # Admin storage: files locally, GitHub commits in production
 ├── types/                  # TypeScript types
 └── public/images/          # Concert photos
 ```

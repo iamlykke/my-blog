@@ -93,10 +93,12 @@ function ShowRow({ concert, today }: { concert: Concert; today: string }) {
               {setlist.encore.map((s, i) => <li key={`e${i}`} className="encore">{s}</li>)}
             </ol>
           </div>
-          <div>
-            <div className="soft-label">Note</div>
-            <p className="soft-note">{note || "—"}</p>
-          </div>
+          {note && (
+            <div>
+              <div className="soft-label">Note</div>
+              <p className="soft-note">{note}</p>
+            </div>
+          )}
         </div>
       )}
     </li>

@@ -613,73 +613,85 @@
     "date": "27.01.2026",
     "artist": "Architects, LANDMVRKS, President",
     "location": "Budapest, Hungary",
-    "venue": "Papp Laszlo Sportarena"
+    "venue": "Papp Laszlo Sportarena",
+    "setlistUrl": "https://www.setlist.fm/setlist/architects/2026/papp-laszlo-sportarena-budapest-hungary-1b45e108.html"
   },
   {
     "date": "05.02.2026",
     "artist": "Jane Air",
     "location": "Belgrade, Serbia",
-    "venue": "Zappa Baza"
+    "venue": "Zappa Baza",
+    "setlistUrl": "https://www.setlist.fm/setlist/jane-air/2026/zappa-baza-belgrade-serbia-6b71822e.html"
   },
   {
     "date": "18.02.2026",
     "artist": "Anacondaz",
     "location": "Yerevan, Armenia",
-    "venue": "Hard Rock Cafe"
+    "venue": "Hard Rock Cafe",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2026/hard-rock-cafe-yerevan-armenia-4b4c03b2.html"
   },
   {
     "date": "22.03.2026",
     "artist": "Poppy, Ocean Grove, Fox Lake",
     "location": "Budapest, Hungary",
-    "venue": "Barba Negra"
+    "venue": "Barba Negra",
+    "setlistUrl": "https://www.setlist.fm/setlist/poppy/2026/barba-negra-red-stage-budapest-hungary-1b4e61a0.html"
   },
   {
     "date": "06.05.2026",
     "artist": "Anacondaz",
     "location": "Belgrade, Serbia",
-    "venue": "Hangar"
+    "venue": "Hangar",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2026/hangar-luka-beograd-belgrade-serbia-534c039d.html"
   },
   {
     "date": "06.06.2026",
     "artist": "Max Korzh",
     "location": "Istanbul, Turkey",
-    "venue": "Besiktas Stadium"
+    "venue": "Besiktas Stadium",
+    "setlistUrl": "https://www.setlist.fm/setlist/max-korzh/2026/bjk-tupra-stadyumu-beikta-turkey-6b75f2c2.html"
   },
   {
     "date": "13.06.2026",
     "artist": "Noize MC",
     "location": "Belgrade, Serbia",
-    "venue": "Novi Tekstil"
-  },
-  {
-    "date": "14.08.2026",
-    "artist": "Bring Me the Horizon",
-    "location": "Budapest, Hungary",
-    "venue": "Sziget"
-  },
-  {
-    "date": "16.08.2026",
-    "artist": "Deftones",
-    "location": "Vienna, Austria",
-    "venue": "METAstadt"
-  },
-  {
-    "date": "18.08.2026",
-    "artist": "Deftones, Turnstile",
-    "location": "Berlin, Germany",
-    "venue": "Max-Schmeling-Halle"
+    "venue": "Novi Tekstil",
+    "setlistUrl": "https://www.setlist.fm/setlist/noize-mc/2026/new-tekstil-belgrade-serbia-43729fcf.html"
   },
   {
     "date": "23.07.2026",
     "artist": "House of Protection",
     "location": "Budapest, Hungary",
-    "venue": "Durer Kert"
+    "venue": "Durer Kert",
+    "setlistUrl": "https://www.setlist.fm/setlist/house-of-protection/2026/durer-kert-budapest-hungary-7377a67d.html"
+  },
+  {
+    "date": "14.08.2026",
+    "artist": "Bring Me the Horizon",
+    "location": "Budapest, Hungary",
+    "venue": "Sziget",
+    "setlistUrl": "https://www.setlist.fm/setlist/bring-me-the-horizon/2026/obudai-sziget-budapest-hungary-1b4b9100.html"
+  },
+  {
+    "date": "16.08.2026",
+    "artist": "Deftones",
+    "location": "Vienna, Austria",
+    "venue": "METAstadt",
+    "setlistUrl": "https://www.setlist.fm/setlist/deftones/2026/metastadt-vienna-austria-1b49b518.html"
+  },
+  {
+    "date": "18.08.2026",
+    "artist": "Deftones, Turnstile",
+    "location": "Berlin, Germany",
+    "venue": "Parkbuhne Wuhlheide",
+    "setlistUrl": "https://www.setlist.fm/setlist/deftones/2026/parkbuhne-wuhlheide-berlin-germany-34c9103.html"
   },
   {
     "date": "28.10.2026",
     "artist": "Fontaines D.C.",
     "location": "Belgrade, Serbia",
-    "venue": "Hangar"
+    "venue": "Hangar",
+    "setlistUrl": "https://www.setlist.fm/setlist/fontaines-dc/2026/hangar-luka-beograd-belgrade-serbia-2371549f.html"
   },
   {
     "date": "04.01.2027",
