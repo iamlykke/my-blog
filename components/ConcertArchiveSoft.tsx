@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { ArrowUpRight, ChevronLeft, ChevronRight, MapPin, Search } from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight, MapPin, Search, X } from "lucide-react";
 import { Concert } from "@/types";
 import { toIso } from "@/lib/concerts";
 import { getNote, getSetlist } from "@/lib/setlists";
@@ -276,6 +276,11 @@ export function ConcertArchiveSoft({ concerts }: { concerts: Concert[] }) {
           <Search size={18} aria-hidden />
           <span className="sr-only">Search</span>
           <input type="search" placeholder="Search artist, venue or city" value={query} onChange={(e) => setQuery(e.target.value)} />
+          {query && (
+            <button type="button" className="soft-search-clear" onClick={() => setQuery("")} aria-label="Clear search">
+              <X size={14} aria-hidden />
+            </button>
+          )}
         </label>
         <SoftSelect label="City" placeholder="All cities" options={cities} value={city} onChange={setCity} searchable />
         <SoftSelect label="Artist" placeholder="All artists" options={artists} value={artist} onChange={setArtist} searchable />

@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { ArrowUpRight, Check, ChevronLeft, ChevronRight, CircleAlert, Download, ListMusic, LogOut, PencilLine, Plus, Search } from "lucide-react";
+import { ArrowUpRight, Check, ChevronLeft, ChevronRight, CircleAlert, Download, ListMusic, LogOut, PencilLine, Plus, Search, X } from "lucide-react";
 import { SoftHeader } from "@/components/SoftHeader";
 import { Combobox } from "@/components/Combobox";
 import type { Concert } from "@/types";
@@ -158,7 +158,12 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
         <aside className="admin-list">
           <label className="admin-search">
             <Search size={18} aria-hidden />
-            <input placeholder="Артист, площадка или город" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Поиск" />
+            <input type="search" placeholder="Артист, площадка или город" value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Поиск" />
+            {query && (
+              <button type="button" className="soft-search-clear" onClick={() => setQuery("")} aria-label="Очистить поиск">
+                <X size={14} aria-hidden />
+              </button>
+            )}
           </label>
           <div
             className="admin-years" role="group" aria-label="Год"

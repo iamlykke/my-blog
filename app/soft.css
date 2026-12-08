@@ -125,9 +125,15 @@ body:has(.soft) { background: #f4f4f5; }
 .soft-select-chev { color: var(--muted); flex: none; transition: transform .25s cubic-bezier(.22, 1, .36, 1); }
 .soft-select.open .soft-select-chev { transform: rotate(180deg); }
 .soft-select.has-value .soft-select-chev { opacity: 0; }
+.soft input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.soft .soft-search-clear {
+  flex: none; display: grid; place-items: center; width: 24px; height: 24px; margin-right: -10px; border-radius: 50%;
+  background: var(--bg); color: var(--muted); cursor: pointer;
+}
+.soft .soft-search-clear:hover { color: var(--text); }
 .soft-select-clear {
   position: absolute; right: 14px; top: 50%; translate: 0 -50%; width: 24px; height: 24px; border-radius: 50%;
-  display: grid; place-items: center; background: var(--bg) !important; color: var(--muted) !important;
+  display: grid; place-items: center; background: var(--bg) !important; color: var(--muted) !important; cursor: pointer;
 }
 .soft-select-clear:hover { color: var(--text) !important; }
 
