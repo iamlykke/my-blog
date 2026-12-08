@@ -1,7 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { ArrowUpRight, ChevronLeft, ChevronRight, Download, ListMusic, LogOut, PencilLine, Plus, Search } from "lucide-react";
+import { useMemo, useRef, useState } from "react";
+import { ArrowUpRight, Check, ChevronLeft, ChevronRight, CircleAlert, Download, ListMusic, LogOut, PencilLine, Plus, Search } from "lucide-react";
 import { SoftHeader } from "@/components/SoftHeader";
 import { Combobox } from "@/components/Combobox";
 import type { Concert } from "@/types";
@@ -41,7 +41,13 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
   const [form, setForm] = useState<Form>(empty);
   const [query, setQuery] = useState("");
   const [year, setYear] = useState<string | null>(null);
-  const [status, setStatus] = useState<{ ok: boolean; text: string } | null>(null);
+  const [toast, setToast] = useState<{ ok: boolean; text: string; id: number } | null>(null);
+  const toastTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const notify = (ok: boolean, text: string) => {
+    clearTimeout(toastTimer.current);
+    setToast({ ok, text, id: Date.now() });
+    toastTimer.current = setTimeout(() => setToast(null), ok ? 2500 : 6000);
+  };
   const [busy, setBusy] = useState<"save" | "import" | null>(null);
 
   const call = async (url: string, init?: RequestInit) => {
@@ -79,7 +85,6 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
   };
 
   const pick = (c: Concert | null) => {
-    setStatus(null);
     setSelected(c ? keyOf(c) : null);
     setForm(c ? toForm(c, data.setlists[keyOf(c)]) : empty);
     setView("edit");
@@ -92,7 +97,6 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
     setBusy("save");
-    setStatus(null);
     const { ok, body } = await call("/api/admin", {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
@@ -103,9 +107,9 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
       }),
     });
     setBusy(null);
-    if (!ok) return setStatus({ ok: false, text: body.error });
+    if (!ok) return notify(false, body.error);
     setSelected(body.key);
-    setStatus({ ok: true, text: local ? "Сохранено в content/*.json" : "Опубликовано. На сайте появится примерно через минуту." });
+    notify(true, local ? "Сохранено" : "Опубликовано");
     load();
   };
 
@@ -114,7 +118,7 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
     setBusy("save");
     const { ok, body } = await call(`/api/admin?key=${encodeURIComponent(selected)}`, { method: "DELETE" });
     setBusy(null);
-    if (!ok) return setStatus({ ok: false, text: body.error });
+    if (!ok) return notify(false, body.error);
     setSelected(null);
     setForm(empty);
     setView("list");
@@ -123,12 +127,11 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
 
   const importFm = async () => {
     setBusy("import");
-    setStatus(null);
     const { ok, body } = await call(`/api/admin/setlistfm?url=${encodeURIComponent(form.setlistUrl)}`);
     setBusy(null);
-    if (!ok) return setStatus({ ok: false, text: body.error });
+    if (!ok) return notify(false, body.error);
     setForm((f) => ({ ...f, songs: body.songs.join("\n"), encore: body.encore.join("\n") }));
-    setStatus({ ok: true, text: `Загружено ${body.songs.length} + ${body.encore.length} в энкоре. Не забудь сохранить.` });
+    notify(true, `Загружено треков: ${body.songs.length + body.encore.length}`);
   };
 
   const songCount = lines(form.songs).length;
@@ -265,12 +268,20 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
             {selected && (
               <button type="button" className="admin-btn ghost danger" onClick={remove} disabled={!!busy}>Удалить концерт</button>
             )}
-            {status && <span className={`admin-status ${status.ok ? "ok" : "err"}`} role="status">{status.text}</span>}
             <button type="submit" className="admin-btn primary big" disabled={!!busy}>
               {busy === "save" ? "Сохраняю…" : local ? "Сохранить" : "Сохранить и опубликовать"}
             </button>
           </div>
         </form>
+      </div>
+
+      <div className="admin-toast-region" role="status" aria-live="polite">
+        {toast && (
+          <div key={toast.id} className={`admin-toast ${toast.ok ? "" : "err"}`}>
+            {toast.ok ? <Check size={16} aria-hidden /> : <CircleAlert size={16} aria-hidden />}
+            {toast.text}
+          </div>
+        )}
       </div>
     </div>
   );
