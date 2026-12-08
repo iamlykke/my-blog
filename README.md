@@ -61,6 +61,7 @@ Everything is edited in the admin at `/admin`: shows, setlists, notes.
 - **Production:** sign in with GitHub (only the IDs in `ADMIN_GITHUB_ID`). Every save is a commit to `master` with `content/concerts.json` / `content/setlists.json`, Vercel redeploys in about a minute. Run `git pull` before working locally.
 - **Locally:** `npm run dev` → [localhost:3000/admin](http://localhost:3000/admin), no login, saves straight to the files. `/admin?login` previews the sign-in screen.
 - Paste a setlist.fm link and press **Загрузить треки** to pull the setlist (needs `SETLISTFM_API_KEY`).
+- **Bulk fill:** `npm run setlists:find` searches setlist.fm for every past show without a setlist (`--year=2025`, `--dry`). It never overwrites existing data; review `git diff` and commit.
 - **New city on the map.** Add its coordinates to [`lib/cityCoords.ts`](lib/cityCoords.ts): `"London": [51.5074, -0.1278],`
 
 Environment variables are listed in [`.env.example`](.env.example).

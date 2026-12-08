@@ -9,13 +9,15 @@
     "date": "14.04.2012",
     "artist": "Simple Plan",
     "location": "Saint-Petersburg, Russia",
-    "venue": "DK Lensoveta"
+    "venue": "DK Lensoveta",
+    "setlistUrl": "https://www.setlist.fm/setlist/simple-plan/2012/dk-lensoveta-saint-petersburg-russia-5bde7b1c.html"
   },
   {
     "date": "29.09.2012",
     "artist": "Noize MC",
     "location": "Saint-Petersburg, Russia",
-    "venue": "GlavClub"
+    "venue": "GlavClub",
+    "setlistUrl": "https://www.setlist.fm/setlist/noize-mc/2012/glavclub-saint-petersburg-russia-6bdd0e56.html"
   },
   {
     "date": "25.06.2013",
@@ -33,25 +35,29 @@
     "date": "25.06.2013",
     "artist": "Green Day, All Time Low",
     "location": "Saint-Petersburg, Russia",
-    "venue": "SKK"
+    "venue": "SKK",
+    "setlistUrl": "https://www.setlist.fm/setlist/green-day/2013/tallinna-lauluvaljak-tallinn-estonia-33d920d1.html"
   },
   {
     "date": "25.06.2013",
     "artist": "A Day To Remember",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/a-day-to-remember/2013/zal-ozhidaniya-saint-petersburg-russia-7bd916ec.html"
   },
   {
     "date": "06.12.2013",
     "artist": "We Butter the Bread With Butter",
     "location": "Saint-Petersburg, Russia",
-    "venue": "MOD"
+    "venue": "MOD",
+    "setlistUrl": "https://www.setlist.fm/setlist/we-butter-the-bread-with-butter/2013/aurora-concert-hall-saint-petersburg-russia-6bc412ce.html"
   },
   {
     "date": "30.01.2014",
     "artist": "Our Last Night",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/our-last-night/2014/zal-ozhidaniya-saint-petersburg-russia-73e76e29.html"
   },
   {
     "date": "01.02.2014",
@@ -63,37 +69,43 @@
     "date": "08.02.2014",
     "artist": "Anacondaz",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2014/club-zal-saint-petersburg-russia-734fbaa1.html"
   },
   {
     "date": "08.03.2014",
     "artist": "Chunk! No Captain Chunk!",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Mod"
+    "venue": "Mod",
+    "setlistUrl": "https://www.setlist.fm/setlist/chunk-no-captain-chunk/2014/mod-saint-petersburg-russia-53c2ffe1.html"
   },
   {
     "date": "03.04.2014",
     "artist": "Eskimo Callboy",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/electric-callboy/2014/tele-club-yekaterinburg-russia-63c07a1b.html"
   },
   {
     "date": "01.07.2014",
     "artist": "Deftones",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/deftones/2014/a2-saint-petersburg-russia-3bc1881c.html"
   },
   {
     "date": "03.07.2014",
     "artist": "Architects, Vorvan",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Kosmonavt"
+    "venue": "Kosmonavt",
+    "setlistUrl": "https://www.setlist.fm/setlist/architects/2014/kosmonavt-saint-petersburg-russia-23c1f41b.html"
   },
   {
     "date": "04.07.2014",
     "artist": "Enter Shikari, Count To Six",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/enter-shikari/2014/a2-saint-petersburg-russia-43c1fb7f.html"
   },
   {
     "date": "11.10.2014",
@@ -105,13 +117,15 @@
     "date": "27.10.2014",
     "artist": "Monuments, Hacktivist",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/monuments/2014/kiff-aarau-switzerland-43cc2f2f.html"
   },
   {
     "date": "27.10.2014",
     "artist": "The Neighbourhood",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/the-neighbourhood/2014/a2-saint-petersburg-russia-1bcc31f8.html"
   },
   {
     "date": "14.02.2015",
@@ -123,7 +137,8 @@
     "date": "03.03.2015",
     "artist": "We Butter the Bread With Butter",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zoccolo"
+    "venue": "Zoccolo",
+    "setlistUrl": "https://www.setlist.fm/setlist/we-butter-the-bread-with-butter/2015/kosmonavt-saint-petersburg-russia-73cb8e69.html"
   },
   {
     "date": "25.03.2015",
@@ -135,85 +150,99 @@
     "date": "31.05.2015",
     "artist": "Enter Shikari, Hacktivist",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/enter-shikari/2015/a2-saint-petersburg-russia-13c9859d.html"
   },
   {
     "date": "28.07.2015",
     "artist": "Chunk! No Captain Chunk!",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/chunk-no-captain-chunk/2015/zal-ozhidaniya-saint-petersburg-russia-13f661f9.html"
   },
   {
     "date": "08.12.2015",
     "artist": "Bring Me the Horizon",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Sibur Arena"
+    "venue": "Sibur Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/bring-me-the-horizon/2015/sibur-arena-saint-petersburg-russia-13f2e989.html"
   },
   {
     "date": "20.03.2016",
     "artist": "Kodaline",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/kodaline/2016/a2-saint-petersburg-russia-63f02e23.html"
   },
   {
     "date": "18.04.2016",
     "artist": "Hacktivist",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/hacktivist/2016/zal-ozhidaniya-saint-petersburg-russia-73f1f2ad.html"
   },
   {
     "date": "18.09.2016",
     "artist": "Adept",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/adept/2016/zal-ozhidaniya-saint-petersburg-russia-3fd85bf.html"
   },
   {
     "date": "04.02.2017",
     "artist": "Architects",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/architects/2017/a2-saint-petersburg-russia-33f81c95.html"
   },
   {
     "date": "18.02.2017",
     "artist": "A Day To Remember",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/a-day-to-remember/2017/a2-saint-petersburg-russia-7bf852b0.html"
   },
   {
     "date": "18.05.2017",
     "artist": "Enter Shikari",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/enter-shikari/2017/a2-saint-petersburg-russia-4be7f366.html"
   },
   {
     "date": "27.06.2017",
     "artist": "Chelsea Grin",
     "location": "Saint-Petersburg, Russia",
-    "venue": "MOD"
+    "venue": "MOD",
+    "setlistUrl": "https://www.setlist.fm/setlist/chelsea-grin/2017/mod-saint-petersburg-russia-3be43c3c.html"
   },
   {
     "date": "23.10.2017",
     "artist": "Machine Gun Kelly",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Kosmonavt"
+    "venue": "Kosmonavt",
+    "setlistUrl": "https://www.setlist.fm/setlist/mgk/2017/kosmonavt-saint-petersburg-russia-4be32792.html"
   },
   {
     "date": "28.10.2017",
     "artist": "Oxxxymiron",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Ledoviy Palace"
+    "venue": "Ledoviy Palace",
+    "setlistUrl": "https://www.setlist.fm/setlist/oxxxymiron/2017/ledovy-dvorets-saint-petersburg-russia-3e37537.html"
   },
   {
     "date": "13.01.2018",
     "artist": "Anacondaz",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Aurora"
+    "venue": "Aurora",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2018/aurora-concert-hall-saint-petersburg-russia-73ea46f5.html"
   },
   {
     "date": "16.02.2018",
     "artist": "Oceans Ate Alaska",
     "location": "Saint-Petersburg, Russia",
-    "venue": "MOD"
+    "venue": "MOD",
+    "setlistUrl": "https://www.setlist.fm/setlist/oceans-ate-alaska/2018/mod-saint-petersburg-russia-7bef9ec8.html"
   },
   {
     "date": "24.03.2018",
@@ -225,7 +254,8 @@
     "date": "02.04.2018",
     "artist": "Of Mice & Men",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/of-mice-and-men/2018/zal-ozhidaniya-saint-petersburg-russia-33ecac51.html"
   },
   {
     "date": "21.04.2018",
@@ -249,13 +279,15 @@
     "date": "04.12.2018",
     "artist": "Architects",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/architects/2018/a2-saint-petersburg-russia-13974985.html"
   },
   {
     "date": "07.12.2018",
     "artist": "Noize MC",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Yubileyniy"
+    "venue": "Yubileyniy",
+    "setlistUrl": "https://www.setlist.fm/setlist/noize-mc/2018/sk-yubileyny-saint-petersburg-russia-2394b8ab.html"
   },
   {
     "date": "08.12.2018",
@@ -267,31 +299,36 @@
     "date": "23.12.2018",
     "artist": "Max Korzh",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Ice Palace"
+    "venue": "Ice Palace",
+    "setlistUrl": "https://www.setlist.fm/setlist/max-korzh/2018/ledovy-dvorets-saint-petersburg-russia-5394cbb1.html"
   },
   {
     "date": "05.01.2019",
     "artist": "Anacondaz",
     "location": "Moscow, Russia",
-    "venue": "Arbat Hall"
+    "venue": "Arbat Hall",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2019/arbat-hall-moscow-russia-7b9c0a08.html"
   },
   {
     "date": "09.03.2019",
     "artist": "Enter Shikari",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/enter-shikari/2019/a2-saint-petersburg-russia-3b923c0c.html"
   },
   {
     "date": "14.04.2019",
     "artist": "Max Korzh",
     "location": "Kazan, Russia",
-    "venue": "TatNeft Arena"
+    "venue": "TatNeft Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/max-korzh/2019/tatneft-arena-kazan-russia-23ba941b.html"
   },
   {
     "date": "02.08.2019",
     "artist": "Rammstein",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zenit Arena"
+    "venue": "Zenit Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/rammstein/2019/gazprom-arena-saint-petersburg-russia-2b9e5896.html"
   },
   {
     "date": "18.08.2019",
@@ -303,31 +340,36 @@
     "date": "20.08.2019",
     "artist": "Nothing Nowhere",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Zal Ozhidaniya"
+    "venue": "Zal Ozhidaniya",
+    "setlistUrl": "https://www.setlist.fm/setlist/nothingnowhere/2019/club-zal-saint-petersburg-russia-3b9a0450.html"
   },
   {
     "date": "24.08.2019",
     "artist": "Max Korzh",
     "location": "Minsk, Belarus",
-    "venue": "Dynamo Stadion"
+    "venue": "Dynamo Stadion",
+    "setlistUrl": "https://www.setlist.fm/setlist/max-korzh/2019/dinamo-stadium-minsk-belarus-3f2959f.html"
   },
   {
     "date": "31.08.2019",
     "artist": "Max Korzh",
     "location": "Moscow, Russia",
-    "venue": "VTB Arena"
+    "venue": "VTB Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/max-korzh/2019/vtb-arena-moscow-russia-3b9f5400.html"
   },
   {
     "date": "23.11.2019",
     "artist": "Anacondaz",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2019/a2-saint-petersburg-russia-6b9a064e.html"
   },
   {
     "date": "28.11.2019",
     "artist": "Fever 333",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "setlistUrl": "https://www.setlist.fm/setlist/fever-333/2019/a2-saint-petersburg-russia-5b9a2f28.html"
   },
   {
     "date": "14.12.2019",
@@ -339,25 +381,29 @@
     "date": "03.01.2020",
     "artist": "Noize MC",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Kosmonavt"
+    "venue": "Kosmonavt",
+    "setlistUrl": "https://www.setlist.fm/setlist/noize-mc/2020/kosmonavt-saint-petersburg-russia-23993c17.html"
   },
   {
     "date": "10.01.2020",
     "artist": "Anacondaz",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Kosmonavt"
+    "venue": "Kosmonavt",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2020/kosmonavt-saint-petersburg-russia-6b868a7e.html"
   },
   {
     "date": "23.01.2020",
     "artist": "Parks Squares and Alleys",
     "location": "Saint-Petersburg, Russia",
-    "venue": "MOD"
+    "venue": "MOD",
+    "setlistUrl": "https://www.setlist.fm/setlist/parks-squares-and-alleys/2020/mod-saint-petersburg-russia-3b44b41c.html"
   },
   {
     "date": "08.02.2020",
     "artist": "Bring Me the Horizon",
     "location": "Moscow, Russia",
-    "venue": "Megasport Arena"
+    "venue": "Megasport Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/bring-me-the-horizon/2020/megasport-palace-moscow-russia-5398d3bd.html"
   },
   {
     "date": "16.08.2020",
@@ -392,7 +438,8 @@
     "date": "22.04.2022",
     "artist": "Anacondaz",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Aurora"
+    "venue": "Aurora",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2022/aurora-concert-hall-saint-petersburg-russia-33a3640d.html"
   },
   {
     "date": "22.05.2022",
@@ -409,19 +456,22 @@
     "date": "15.10.2022",
     "artist": "Anacondaz",
     "location": "Astana, Kazakhstan",
-    "venue": "The Bus"
+    "venue": "The Bus",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2022/the-bus-astana-kazakhstan-53ab1f9d.html"
   },
   {
     "date": "21.03.2023",
     "artist": "Anacondaz",
     "location": "Belgrade, Serbia",
-    "venue": "Dom Omladine"
+    "venue": "Dom Omladine",
+    "setlistUrl": "https://www.setlist.fm/setlist/anacondaz/2023/dom-omladine-belgrade-serbia-5bab1fb8.html"
   },
   {
     "date": "10.04.2023",
     "artist": "Stick To Your Guns",
     "location": "Belgrade, Serbia",
-    "venue": "Dom Omladine"
+    "venue": "Dom Omladine",
+    "setlistUrl": "https://www.setlist.fm/setlist/stick-to-your-guns/2023/dom-omladine-belgrade-serbia-33b8a059.html"
   },
   {
     "date": "14.05.2023",
@@ -433,37 +483,43 @@
     "date": "01.06.2023",
     "artist": "Bring Me the Horizon, Spiritbox",
     "location": "Budapest, Hungary",
-    "venue": "Papp Laszlo Arena"
+    "venue": "Papp Laszlo Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/bring-me-the-horizon/2023/papp-laszlo-sportarena-budapest-hungary-33b94c91.html"
   },
   {
     "date": "06.07.2023",
     "artist": "The Prodigy, Skrillex",
     "location": "Novi Sad, Serbia",
-    "venue": "Exit Festival"
+    "venue": "Exit Festival",
+    "setlistUrl": "https://www.setlist.fm/setlist/the-prodigy/2023/petrovaradin-novi-sad-serbia-6ba7d6f6.html"
   },
   {
     "date": "17.09.2023",
     "artist": "Blink-182, The Story So Far",
     "location": "Hamburg, Germany",
-    "venue": "Barclays Arena"
+    "venue": "Barclays Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/blink182/2023/barclays-arena-hamburg-germany-2ba200b6.html"
   },
   {
     "date": "23.09.2023",
     "artist": "Noize MC",
     "location": "Belgrade, Serbia",
-    "venue": "Hangar"
+    "venue": "Hangar",
+    "setlistUrl": "https://www.setlist.fm/setlist/noize-mc/2023/hangar-luka-beograd-belgrade-serbia-73a396bd.html"
   },
   {
     "date": "13.11.2023",
     "artist": "Enter Shikari, Lake Malice",
     "location": "Belgrade, Serbia",
-    "venue": "Dom Omladine"
+    "venue": "Dom Omladine",
+    "setlistUrl": "https://www.setlist.fm/setlist/enter-shikari/2023/dom-omladine-belgrade-serbia-43a1dbe3.html"
   },
   {
     "date": "27.03.2024",
     "artist": "Bicycles for Afghanistan",
     "location": "Belgrade, Serbia",
-    "venue": "Zappa Baza"
+    "venue": "Zappa Baza",
+    "setlistUrl": "https://www.setlist.fm/setlist/bicycles-for-afghanistan/2024/zappa-baza-belgrade-serbia-3ab41ab.html"
   },
   {
     "date": "19.05.2024",
@@ -475,7 +531,8 @@
     "date": "24.05.2024",
     "artist": "Pale Waves",
     "location": "London, UK",
-    "venue": "The 100 club"
+    "venue": "The 100 club",
+    "setlistUrl": "https://www.setlist.fm/setlist/pale-waves/2024/100-club-london-england-3356acf1.html"
   },
   {
     "date": "25.05.2024",
@@ -487,25 +544,29 @@
     "date": "13.06.2024",
     "artist": "YUNGBLUD",
     "location": "Belgrade, Serbia",
-    "venue": "Hangar"
+    "venue": "Hangar",
+    "setlistUrl": "https://www.setlist.fm/setlist/yungblud/2024/hangar-luka-beograd-belgrade-serbia-63a83a77.html"
   },
   {
     "date": "14.06.2024",
     "artist": "The Smile",
     "location": "Belgrade, Serbia",
-    "venue": "Hangar"
+    "venue": "Hangar",
+    "setlistUrl": "https://www.setlist.fm/setlist/the-smile/2024/hangar-luka-beograd-belgrade-serbia-43ab9b6b.html"
   },
   {
     "date": "25.06.2024",
     "artist": "Bombay Bicycle Club",
     "location": "Belgrade, Serbia",
-    "venue": "Dom Omladine"
+    "venue": "Dom Omladine",
+    "setlistUrl": "https://www.setlist.fm/setlist/bombay-bicycle-club/2024/dom-omladine-belgrade-serbia-4b573bc6.html"
   },
   {
     "date": "29.06.2024",
     "artist": "Green Day, Maid of Ace, Nothing But Thieves",
     "location": "London, UK",
-    "venue": "Wembley"
+    "venue": "Wembley",
+    "setlistUrl": "https://www.setlist.fm/setlist/green-day/2024/wembley-stadium-london-england-2babb4b2.html"
   },
   {
     "date": "13.07.2024",
@@ -517,49 +578,57 @@
     "date": "11.08.2024",
     "artist": "Korn, Loathe, Spiritbox, WARGASM (UK)",
     "location": "London, UK",
-    "venue": "Gunnersbury Park"
+    "venue": "Gunnersbury Park",
+    "setlistUrl": "https://www.setlist.fm/setlist/korn/2024/gunnersbury-park-london-england-baa4146.html"
   },
   {
     "date": "17.08.2024",
     "artist": "Ed Sheeran",
     "location": "Belgrade, Serbia",
-    "venue": "Usce Park"
+    "venue": "Usce Park",
+    "setlistUrl": "https://www.setlist.fm/setlist/ed-sheeran/2024/usce-park-belgrade-serbia-2ba88c8e.html"
   },
   {
     "date": "22.08.2024",
     "artist": "Coldplay",
     "location": "Vienna, Austria",
-    "venue": "Ernst Happel Stadion"
+    "venue": "Ernst Happel Stadion",
+    "setlistUrl": "https://www.setlist.fm/setlist/coldplay/2024/ernst-happel-stadion-vienna-austria-33aba495.html"
   },
   {
     "date": "28.08.2024",
     "artist": "Editors",
     "location": "Belgrade, Serbia",
-    "venue": "Hangar Open Air"
+    "venue": "Hangar Open Air",
+    "setlistUrl": "https://www.setlist.fm/setlist/editors/2024/luka-beograd-belgrade-serbia-6b57de8e.html"
   },
   {
     "date": "11.10.2024",
     "artist": "Thirty Seconds to Mars",
     "location": "Belgrade, Serbia",
-    "venue": "Stark Arena"
+    "venue": "Stark Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/thirty-seconds-to-mars/2024/beogradska-arena-belgrade-serbia-635642f3.html"
   },
   {
     "date": "02.11.2024",
     "artist": "The Story So Far, Angel Dust",
     "location": "London, UK",
-    "venue": "Roundhouse"
+    "venue": "Roundhouse",
+    "setlistUrl": "https://www.setlist.fm/setlist/the-story-so-far/2024/roundhouse-london-england-6b52b65e.html"
   },
   {
     "date": "12.11.2024",
     "artist": "Sum 41, Neck Deep",
     "location": "Budapest, Hungary",
-    "venue": "Papp Laszlo Sportarena"
+    "venue": "Papp Laszlo Sportarena",
+    "setlistUrl": "https://www.setlist.fm/setlist/sum-41/2024/papp-laszlo-sportarena-budapest-hungary-3b573430.html"
   },
   {
     "date": "13.11.2024",
     "artist": "Sleep Token, Bilmuri",
     "location": "Budapest, Hungary",
-    "venue": "MVM Dome"
+    "venue": "MVM Dome",
+    "setlistUrl": "https://www.setlist.fm/setlist/sleep-token/2024/mvm-dome-budapest-hungary-3a991b7.html"
   },
   {
     "date": "11.12.2024",
@@ -571,43 +640,50 @@
     "date": "12.12.2024",
     "artist": "Dying Fetus, Chelsea Grin, Despised Icon",
     "location": "Budapest, Hungary",
-    "venue": "Barba Negra"
+    "venue": "Barba Negra",
+    "setlistUrl": "https://www.setlist.fm/setlist/dying-fetus/2024/blue-stage-budapest-hungary-7b548e04.html"
   },
   {
     "date": "24.05.2025",
     "artist": "Born of Osiris",
     "location": "Belgrade, Serbia",
-    "venue": "Zappa Baza"
+    "venue": "Zappa Baza",
+    "setlistUrl": "https://www.setlist.fm/setlist/born-of-osiris/2025/zappa-baza-belgrade-serbia-2b5bf82a.html"
   },
   {
     "date": "16.06.2025",
     "artist": "A Day To Remember, Polaris",
     "location": "Budapest, Hungary",
-    "venue": "Barba Negra"
+    "venue": "Barba Negra",
+    "setlistUrl": "https://www.setlist.fm/setlist/a-day-to-remember/2025/red-stage-budapest-hungary-1b5b7954.html"
   },
   {
     "date": "11.08.2025",
     "artist": "HANABIE., Within Destruction",
     "location": "Belgrade, Serbia",
-    "venue": "Dom Omladine"
+    "venue": "Dom Omladine",
+    "setlistUrl": "https://www.setlist.fm/setlist/hanabie/2025/dom-omladine-belgrade-serbia-7b43c648.html"
   },
   {
     "date": "30.10.2025",
     "artist": "Enter Shikari",
     "location": "Belgrade, Serbia",
-    "venue": "Hangar"
+    "venue": "Hangar",
+    "setlistUrl": "https://www.setlist.fm/setlist/enter-shikari/2025/hangar-luka-beograd-belgrade-serbia-63423e83.html"
   },
   {
     "date": "14.11.2025",
     "artist": "The Plot In You, Saosin, Currents, Cane Hill",
     "location": "Vienna, Austria",
-    "venue": "Gasometer"
+    "venue": "Gasometer",
+    "setlistUrl": "https://www.setlist.fm/setlist/the-plot-in-you/2025/raiffeisen-halle-im-gasometer-vienna-austria-5358a349.html"
   },
   {
     "date": "17.11.2025",
     "artist": "Radiohead",
     "location": "Bologna, Italy",
-    "venue": "Unipol Arena"
+    "venue": "Unipol Arena",
+    "setlistUrl": "https://www.setlist.fm/setlist/radiohead/2025/unipol-arena-casalecchio-di-reno-italy-1340c9d5.html"
   },
   {
     "date": "27.01.2026",
@@ -624,7 +700,7 @@
     "setlistUrl": "https://www.setlist.fm/setlist/jane-air/2026/zappa-baza-belgrade-serbia-6b71822e.html"
   },
   {
-    "date": "18.02.2026",
+    "date": "19.02.2026",
     "artist": "Anacondaz",
     "location": "Yerevan, Armenia",
     "venue": "Hard Rock Cafe",

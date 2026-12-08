@@ -1,6 +1,1482 @@
 {
+  "14.04.2012|Simple Plan": {
+    "songs": [
+      "Shut Up!",
+      "Can't Keep My Hands Off You",
+      "Jump",
+      "When I'm Gone",
+      "Addicted",
+      "You Suck at Love",
+      "Thank You",
+      "Your Love Is a Lie",
+      "Astronaut",
+      "Summer Paradise",
+      "Moves Like Jagger / Dynamite / Sexy and I Know It",
+      "Jet Lag",
+      "The Worst Day Ever / When I'm With You / My Alien / You Don't Mean Anything / God Must Hate Me",
+      "This Song Saved My Life",
+      "Welcome to My Life",
+      "I'd Do Anything"
+    ],
+    "encore": [
+      "Loser of the Year",
+      "I'm Just a Kid",
+      "Crazy",
+      "Perfect"
+    ]
+  },
+  "29.09.2012|Noize MC": {
+    "songs": [
+      "Freestyle",
+      "Freestyle",
+      "Trolleibus",
+      "My khotim tantsevat'",
+      "Tantsy!",
+      "F.S.B.",
+      "Isportit' vam pati!",
+      "Pesnya dlya radio",
+      "Obshchaga",
+      "Vietnam",
+      "Zhizn' bez narkotikov",
+      "Chestnoe slovo",
+      "Arenbi!!!",
+      "Shkolotoi",
+      "Antenny",
+      "Bassein",
+      "Monkey Business",
+      "Sam",
+      "Nashe dvizhenie",
+      "Devochka-skinhead",
+      "Ya glup",
+      "ShlakvaShaklassika",
+      "Mizantrop-rap",
+      "Yes Future!",
+      "Ustroi destroy",
+      "Drug podrugi tëlki brata",
+      "Rugan' iz-za steny",
+      "Na Marse klassno",
+      "Vselennaya beskonechna?",
+      "Vydykhai",
+      "Moë more",
+      "Zaebalis'",
+      "Iz okna"
+    ]
+  },
+  "25.06.2013|Green Day, All Time Low": {
+    "songs": [
+      "99 Revolutions",
+      "Know Your Enemy",
+      "Stay the Night",
+      "Stop When the Red Lights Flash",
+      "Letterbomb",
+      "Oh Love",
+      "Holiday",
+      "Boulevard of Broken Dreams",
+      "Stray Heart",
+      "Murder City",
+      "Waiting",
+      "Burnout",
+      "Hitchin' a Ride",
+      "Welcome to Paradise",
+      "Longview",
+      "St. Jimmy",
+      "When I Come Around",
+      "Basket Case",
+      "She",
+      "King for a Day",
+      "Shout / (I Can't Get No) Satisfaction / Hey Jude",
+      "X-Kid",
+      "Minority"
+    ],
+    "encore": [
+      "American Idiot",
+      "Jesus of Suburbia",
+      "Brutal Love"
+    ]
+  },
+  "25.06.2013|A Day To Remember": {
+    "songs": [
+      "Violence (Enough Is Enough)",
+      "2nd Sucks",
+      "A Shot in the Dark",
+      "I'm Made of Wax, Larry, What Are You Made Of?",
+      "My Life for Hire",
+      "All Signs Point to Lauderdale",
+      "Mr. Highway's Thinking About the End",
+      "Better Off This Way",
+      "Have Faith in Me",
+      "Another Song About the Weekend",
+      "You Already Know What You Are",
+      "Fast Forward to 2012",
+      "Why Walk on Water When We've Got Boats",
+      "Right Back at It Again",
+      "You Should Have Killed Me When You Had the Chance",
+      "The Plot to Bomb the Panhandle"
+    ],
+    "encore": [
+      "It's Complicated",
+      "If It Means a Lot to You",
+      "All I Want",
+      "The Downfall of Us All"
+    ]
+  },
+  "30.01.2014|Our Last Night": {
+    "songs": [
+      "Same Old War",
+      "Age of Ignorance",
+      "Elephants",
+      "Across the Ocean",
+      "Dark Storms",
+      "Fate",
+      "Reason to Love",
+      "Sunrise",
+      "Scared of Change",
+      "Invincible",
+      "Skyfall",
+      "I've Never Felt This Way"
+    ]
+  },
+  "08.03.2014|Chunk! No Captain Chunk!": {
+    "songs": [
+      "Restart",
+      "Captain Blood",
+      "Taking Chances",
+      "I Am Nothing Like You",
+      "We R Who We R",
+      "Reasons to Turn Back",
+      "Bipolar Mind",
+      "Born for Adversity",
+      "Haters Gonna Hate"
+    ],
+    "encore": [
+      "Xoxo",
+      "In Friends We Trust"
+    ]
+  },
+  "01.07.2014|Deftones": {
+    "songs": [
+      "Diamond Eyes",
+      "Be Quiet and Drive (Far Away)",
+      "My Own Summer (Shove It)",
+      "Lhabia",
+      "Tempest",
+      "Swerve City",
+      "Feiticeira",
+      "Digital Bath",
+      "Poltergeist",
+      "Rosemary",
+      "Rocket Skates",
+      "Change (In the House of Flies)",
+      "Around the Fur",
+      "Headup"
+    ],
+    "encore": [
+      "Bored",
+      "Engine No. 9",
+      "Root",
+      "7 Words"
+    ]
+  },
+  "03.07.2014|Architects, Vorvan": {
+    "songs": [
+      "Gravedigger",
+      "C.A.N.C.E.R",
+      "Alpha Omega",
+      "Even If You Win, You're Still a Rat",
+      "Day in Day Out",
+      "Follow the Water",
+      "Naysayer",
+      "The Devil Is Near",
+      "Dead Man Talking",
+      "Colony Collapse",
+      "Early Grave",
+      "Broken Cross"
+    ],
+    "encore": [
+      "Red Hypergiant",
+      "Youth Is Wasted on the Young",
+      "These Colours Don't Run"
+    ]
+  },
+  "04.07.2014|Enter Shikari, Count To Six": {
+    "songs": [
+      "Enter Shikari",
+      "The Paddington Frisk",
+      "Sssnakepit",
+      "Destabilise",
+      "Radiate",
+      "Gandhi Mate, Gandhi",
+      "Anaesthetist",
+      "Rat Race",
+      "Sorry, You're Not a Winner",
+      "Arguing With Thermometers",
+      "Juggernauts",
+      "Mothership",
+      "Constellations"
+    ],
+    "encore": [
+      "Solidarity",
+      "Zzzonked"
+    ]
+  },
+  "27.10.2014|Monuments, Hacktivist": {
+    "songs": [
+      "Origin of Escape",
+      "Degenerate",
+      "Atlas",
+      "I, the Creator"
+    ]
+  },
+  "27.10.2014|The Neighbourhood": {
+    "songs": [
+      "Female Robbery",
+      "Everybody's Watching Me (Uh Oh)",
+      "Jealou$y",
+      "W.D.Y.W.F.M.?",
+      "Baby Came Home",
+      "A Little Death",
+      "Wires",
+      "West Coast",
+      "Let It Go",
+      "Lurk",
+      "Dangerous",
+      "Sweater Weather"
+    ],
+    "encore": [
+      "How",
+      "Afraid"
+    ]
+  },
+  "03.03.2015|We Butter the Bread With Butter": {
+    "songs": [
+      "Pyroman & Astronaut",
+      "Bounce",
+      "Der kleine Vampir",
+      "Meine Brille",
+      "Exorzist",
+      "Breekachu",
+      "Der Tag an dem die Welt unterging",
+      "Superföhn Bananendate",
+      "Fall",
+      "Alle meine Entchen",
+      "Makellos",
+      "Schlaf Kindlein schlaf",
+      "Das Uhrwerk",
+      "Oh Mama mach Kartoffelsalat",
+      "13 Wünsche",
+      "Medien",
+      "Alles was ich will",
+      "World of Warcraft",
+      "Extrem"
+    ]
+  },
+  "31.05.2015|Enter Shikari, Hacktivist": {
+    "songs": [
+      "The Appeal & the Mindsweep I",
+      "Destabilise",
+      "Radiate",
+      "Gandhi Mate, Gandhi",
+      "There's a Price on Your Head",
+      "The Last Garrison",
+      "Juggernauts",
+      "Never Let Go of the Microscope",
+      "Myopia",
+      "Torn Apart",
+      "Interlude",
+      "The Paddington Frisk",
+      "Mothership",
+      "Anaesthetist"
+    ],
+    "encore": [
+      "Dear Future Historians...",
+      "Slipshod",
+      "Sssnakepit"
+    ]
+  },
+  "08.12.2015|Bring Me the Horizon": {
+    "songs": [
+      "Doomed",
+      "Happy Song",
+      "Go to Hell, for Heaven's Sake",
+      "The House of Wolves",
+      "Chelsea Smile",
+      "Throne",
+      "Shadow Moses",
+      "Sleepwalking",
+      "True Friends",
+      "Can You Feel My Heart",
+      "Antivist"
+    ],
+    "encore": [
+      "Blessed With a Curse",
+      "Drown"
+    ]
+  },
+  "20.03.2016|Kodaline": {
+    "songs": [
+      "Ready",
+      "Way Back When",
+      "One Day",
+      "Lost",
+      "High Hopes",
+      "Autopilot",
+      "Brand New Day",
+      "The One",
+      "Love Like This",
+      "Coming Alive",
+      "Honest",
+      "Love Will Set You Free"
+    ],
+    "encore": [
+      "Everything Works Out in the End",
+      "All I Want"
+    ]
+  },
+  "18.04.2016|Hacktivist": {
+    "songs": [
+      "Hate",
+      "False Idols",
+      "Hacktivist",
+      "Taken",
+      "Niggas in Paris",
+      "Blades",
+      "Buszy",
+      "No Way Back",
+      "Deceive & Defy",
+      "Elevate",
+      "Outside the Box"
+    ],
+    "encore": [
+      "Cold Shoulders"
+    ]
+  },
+  "18.09.2016|Adept": {
+    "songs": [
+      "Black Veins",
+      "No Guts, No Glory",
+      "Secrets",
+      "Dark Clouds",
+      "The Business of Living",
+      "Wounds",
+      "Shark! Shark! Shark!",
+      "Sound the Alarm",
+      "Rewind the Tape",
+      "Dead Planet",
+      "The Ivory Tower",
+      "Carry the Weight",
+      "The Lost Boys",
+      "Aftermath"
+    ],
+    "encore": [
+      "Choirs Of Absolution",
+      "Sleepless",
+      "At Least Give Me My Dreams Back, You Negligent Whore!"
+    ]
+  },
+  "04.02.2017|Architects": {
+    "songs": [
+      "Nihilist",
+      "Deathwish",
+      "These Colours Don't Run",
+      "Dead Man Talking",
+      "Early Grave",
+      "Phantom Fear",
+      "The Devil Is Near",
+      "Broken Cross",
+      "Downfall",
+      "Gravedigger",
+      "Colony Collapse",
+      "Follow the Water",
+      "Gravity",
+      "Naysayer"
+    ],
+    "encore": [
+      "A Match Made in Heaven",
+      "Gone With the Wind"
+    ]
+  },
+  "18.02.2017|A Day To Remember": {
+    "songs": [
+      "Mr. Highway's Thinking About the End",
+      "Paranoia",
+      "2nd Sucks",
+      "Right Back at It Again",
+      "I'm Made of Wax, Larry, What Are You Made Of?",
+      "It's Complicated",
+      "We Got This",
+      "Bad Vibrations",
+      "Exposed",
+      "Have Faith in Me",
+      "Justified",
+      "Homesick",
+      "Naivety",
+      "All I Want",
+      "The Plot to Bomb the Panhandle"
+    ],
+    "encore": [
+      "If It Means a Lot to You",
+      "All Signs Point to Lauderdale",
+      "The Downfall of Us All"
+    ]
+  },
+  "18.05.2017|Enter Shikari": {
+    "songs": [
+      "Stand Your Ground; This Is Ancient Land",
+      "Enter Shikari",
+      "Mothership",
+      "Anything Can Happen in the Next Half Hour...",
+      "Interlude 1",
+      "Labyrinth",
+      "Hoodwinker",
+      "Sorry, You're Not a Winner",
+      "Juggernauts",
+      "No Sssweat",
+      "Today Won't Go Down in History",
+      "Anaesthetist",
+      "Return to Energiser",
+      "Jonny Sniper",
+      "Adieu"
+    ],
+    "encore": [
+      "Redshift",
+      "OK, Time for Plan B",
+      "The Appeal & the Mindsweep II"
+    ]
+  },
+  "23.10.2017|Machine Gun Kelly": {
+    "songs": [
+      "The Gunner",
+      "Golden God",
+      "Wild Boy",
+      "At My Best",
+      "Numb",
+      "Kiss the Sky",
+      "Go for Broke",
+      "Alpha Omega",
+      "Sail",
+      "Trap Paris",
+      "Young Man",
+      "The Break Up",
+      "Bad Mother F*cker",
+      "Wake + Bake",
+      "Let You Go",
+      "Bad Things",
+      "Rehab",
+      "Till I Die",
+      "27"
+    ]
+  },
+  "28.10.2017|Oxxxymiron": {
+    "songs": [
+      "Vsego lish pisatel",
+      "Earth Burns",
+      "Pora vozvrashhat'sja domoj",
+      "Yeti i deti",
+      "Mashina progressa / 1703",
+      "Fata morgana",
+      "V govne",
+      "Vechnyj zhid",
+      "Zhuk v muraveynike",
+      "Devochka Pizdec",
+      "Slovo Mera",
+      "Nakanune",
+      "Porchy - Imperial",
+      "Porchy - Cocaina",
+      "Perepleteno",
+      "Pesenka gremlina",
+      "Kolybelnaya",
+      "Vostochnyi Mordor",
+      "Hitinoviy pokrov",
+      "Bipoljarochka",
+      "Priznaki zhizni",
+      "Volapjuk",
+      "Bolshe Bena",
+      "Nevalyashka",
+      "Bashnya is slonovoy kosti",
+      "Polygon",
+      "Tentakli",
+      "Gde nas net",
+      "Gorod pod podoshvoy"
+    ],
+    "encore": [
+      "Gde nas net",
+      "Devochka Pizdec"
+    ]
+  },
+  "13.01.2018|Anacondaz": {
+    "songs": [
+      "Spasi, no ne sokhraniai",
+      "Pesnia Deda Moroza i Snegurochki",
+      "Besit",
+      "Angel",
+      "BDSM",
+      "Kruglyi god",
+      "Beliashi",
+      "Mne mne mne",
+      "Rokstar",
+      "Nenavizhu",
+      "Fotoshop",
+      "Chego radi?",
+      "Srednii palets",
+      "Dvoe",
+      "Smotri na menia",
+      "Sem milliardov / Privet, Gitler",
+      "Protiv sistemy",
+      "Mama, ia liubliu",
+      "Skoraia pomoshch",
+      "Khaos",
+      "Moi muzh",
+      "Mototsipl",
+      "Vsem pizdets",
+      "Poezda"
+    ]
+  },
+  "02.04.2018|Of Mice & Men": {
+    "songs": [
+      "Defy",
+      "Warzone",
+      "Unbreakable",
+      "Would You Still Be There",
+      "Money",
+      "On the Inside",
+      "Pain",
+      "Bones Exposed",
+      "Instincts",
+      "YDG / Still YDG'n / Forever YDG'n"
+    ],
+    "encore": [
+      "You're Not Alone",
+      "The Depths"
+    ]
+  },
+  "04.12.2018|Architects": {
+    "songs": [
+      "Death Is Not Defeat",
+      "Modern Misery",
+      "Nihilist",
+      "Deathwish",
+      "Broken Cross",
+      "Holy Hell",
+      "Royal Beggars",
+      "Gravedigger",
+      "Mortal After All",
+      "Downfall",
+      "Naysayer",
+      "These Colours Don't Run",
+      "A Match Made in Heaven",
+      "Hereafter"
+    ],
+    "encore": [
+      "Gone With the Wind",
+      "Doomsday"
+    ]
+  },
+  "07.12.2018|Noize MC": {
+    "songs": [
+      "Za zakrytoi dver'yu",
+      "Make Some Noize",
+      "Pesnya dlya radio",
+      "Lyudi s avtomatami",
+      "Childfree",
+      "Korroziya hip-hopa",
+      "Bassein",
+      "Vselennaya beskonechna?",
+      "Sledy na spine",
+      "Na Marse klassno",
+      "Iordan",
+      "Zhvachka",
+      "V temnote",
+      "Yes Future!",
+      "Ustroi destroy",
+      "Tantsy!",
+      "Golos & struny",
+      "S nami",
+      "Bez nas",
+      "Piterskie kryshi",
+      "Moë more",
+      "Grabli",
+      "Vydykhai",
+      "Rugan' iz-za steny",
+      "Antenny",
+      "Iz okna",
+      "Marafon",
+      "Arenbi!!!",
+      "Poslednyaya pesnya"
+    ]
+  },
+  "23.12.2018|Max Korzh": {
+    "songs": [
+      "Stilevo",
+      "Molodost' vsë proshchaet",
+      "Gde tvoya lyubov'",
+      "Zhit' v kaif",
+      "Vremya",
+      "Zelënyi chemodan",
+      "Amsterdam",
+      "Zdorovyi son",
+      "Plamennyi svet",
+      "V temnote",
+      "Malinovyi zakat",
+      "Malyi povzroslel",
+      "Bez kosyaka",
+      "Slovo patsana",
+      "Kontrolʹnyi",
+      "Proletarka",
+      "Optimist",
+      "Vspominai menya",
+      "Gory po koleno",
+      "17 let"
+    ]
+  },
+  "05.01.2019|Anacondaz": {
+    "songs": [
+      "Ni kapli ne bolno",
+      "Angel",
+      "Kruglyi god",
+      "Spasi, no ne sokhraniai",
+      "Besit",
+      "Rokstar",
+      "Dubak",
+      "BDSM",
+      "Drama",
+      "Kaberne",
+      "Vospominaniia o tebe",
+      "Naivnost",
+      "Chego radi?",
+      "Smotri na menia",
+      "Skoraia pomoshch",
+      "Vsyo budet xorosho",
+      "Ty znaesh, kto on",
+      "Mama, ia liubliu",
+      "Tvoemu novomu parniu",
+      "Nakhui tebia i tvoikh druzei",
+      "Khaos",
+      "Moi muzh",
+      "Mototsipl",
+      "Poezda"
+    ]
+  },
+  "09.03.2019|Enter Shikari": {
+    "songs": [
+      "The Sights",
+      "Step Up",
+      "Labyrinth",
+      "Arguing With Thermometers",
+      "Rabble Rouser",
+      "Halcyon",
+      "Hectic",
+      "Gap in the Fence",
+      "Shinrin-Yoku",
+      "The Revolt of the Atoms",
+      "Slipshod",
+      "Gandhi Mate, Gandhi",
+      "Mothership",
+      "Insomnia",
+      "Havoc B",
+      "Airfield",
+      "Undercover Agents",
+      "No Sleep Tonight",
+      "Stop the Clocks",
+      "Sorry, You're Not a Winner",
+      "The Last Garrison",
+      "...Meltdown",
+      "Anaesthetist"
+    ],
+    "encore": [
+      "Take My Country Back",
+      "Juggernauts",
+      "Live Outside"
+    ]
+  },
+  "14.04.2019|Max Korzh": {
+    "songs": [
+      "Nastoyashchiy",
+      "Ulitsy bez fonarei",
+      "Stilevo",
+      "Gde tvoya lyubov'",
+      "Molodost' vsë proshchaet",
+      "Zhit' v kaif",
+      "Vremya",
+      "Plamennyi svet",
+      "Motylek",
+      "P'yanyi dozhd'",
+      "Taet dym",
+      "Zelënyi chemodan",
+      "Amsterdam",
+      "Domashniy",
+      "Zdorovyi son",
+      "Bez kosyaka",
+      "Slovo patsana",
+      "Nebo pomozhet nam"
+    ]
+  },
+  "02.08.2019|Rammstein": {
+    "songs": [
+      "Was ich liebe",
+      "Links 2 3 4",
+      "Tattoo",
+      "Sehnsucht",
+      "Zeig dich",
+      "Mein Herz brennt",
+      "Puppe",
+      "Heirate mich",
+      "Diamant",
+      "Deutschland",
+      "Radio",
+      "Mein Teil",
+      "Du hast",
+      "Sonne",
+      "Ohne dich"
+    ],
+    "encore": [
+      "Engel",
+      "Ausländer",
+      "Du riechst so gut",
+      "Pussy",
+      "Rammstein",
+      "Ich will"
+    ]
+  },
+  "20.08.2019|Nothing Nowhere": {
+    "songs": [
+      "Clarity in Kerosene",
+      "dread",
+      "vacanter",
+      "DESTRUCTION",
+      "Letdown",
+      "better",
+      "wooden home",
+      "Weight of the Wind",
+      "TORTURE",
+      "TRUE LOVE",
+      "Hopes Up",
+      "hammer",
+      "Nevermore",
+      "Skully",
+      "I'm Sorry, I'm Trying"
+    ]
+  },
+  "24.08.2019|Max Korzh": {
+    "songs": [
+      "Dvizh",
+      "Stilevo",
+      "Molodost' vsë proshchaet",
+      "Gde tvoya lyubov'",
+      "Vremya",
+      "Zhit' v kaif",
+      "Zelënyi chemodan",
+      "Amsterdam",
+      "Zhgi, syn!",
+      "Zdorovyi son",
+      "Plamennyi svet",
+      "Ne vydumyvai",
+      "Malinovyi zakat",
+      "17 let",
+      "Endorfin",
+      "Za toboi",
+      "P'yanyi dozhd'",
+      "Traliki",
+      "Ulitsy bez fonarei",
+      "Shantazh",
+      "Malyi povzroslel",
+      "Bez kosyaka",
+      "Vygonyaem alkogol'",
+      "Slovo patsana",
+      "Kontrolʹnyi",
+      "Proletarka",
+      "Gory po koleno",
+      "Taet dym",
+      "V temnote",
+      "Nebo pomozhet nam",
+      "Zhizn' ne Gollivud",
+      "Optimist",
+      "2 tipa lyudei"
+    ]
+  },
+  "31.08.2019|Max Korzh": {
+    "songs": [
+      "Isklyuchenie",
+      "Zhit' v kaif",
+      "Vremya",
+      "Zelënyi chemodan",
+      "Amsterdam",
+      "Zhgi, syn!",
+      "Zdorovyi son",
+      "Plamennyi svet",
+      "Ne vydumyvai",
+      "Malinovyi zakat",
+      "17 let",
+      "Endorfin",
+      "P'yanyi dozhd'",
+      "Traliki",
+      "Ulitsy bez fonarei",
+      "Shantazh",
+      "Malyi povzroslel",
+      "Bez kosyaka",
+      "Slovo patsana",
+      "Kontrolʹnyi",
+      "Gory po koleno",
+      "Optimist",
+      "2 tipa lyudei"
+    ]
+  },
+  "28.11.2019|Fever 333": {
+    "songs": [
+      "Made an America",
+      "Only One",
+      "Out of Control",
+      "One of Us",
+      "Brain Stew",
+      "Inglewood",
+      "Walking in My Shoes",
+      "Prey for Me",
+      "Animal",
+      "Trigger",
+      "Am I Here?",
+      "Burn It"
+    ],
+    "encore": [
+      "We're Coming In",
+      "The Innocent",
+      "Hunting Season"
+    ]
+  },
+  "10.01.2020|Anacondaz": {
+    "songs": [
+      "Spasi, no ne sokhraniai",
+      "Besit",
+      "Angel",
+      "Ni kapli ne bolno",
+      "Dubak",
+      "BDSM",
+      "Vospominaniia o tebe",
+      "Mama, ia liubliu",
+      "Chego radi?",
+      "Beliashi / Privet, Gitler",
+      "Smotri na menia",
+      "Skoraia pomoshch",
+      "Kaberne",
+      "Pust oni umrut",
+      "Khaos",
+      "Ty znaesh, kto on",
+      "Tvoemu novomu parniu",
+      "Moi muzh",
+      "Mototsipl",
+      "Nakhui tebia i tvoikh druzei"
+    ],
+    "encore": [
+      "Zhdu chuda",
+      "Vsem pizdets",
+      "Poezda"
+    ]
+  },
+  "08.02.2020|Bring Me the Horizon": {
+    "songs": [
+      "Ludens",
+      "MANTRA",
+      "The House of Wolves",
+      "Avalanche",
+      "wonderful life",
+      "Shadow Moses",
+      "Happy Song",
+      "mother tongue",
+      "sugar honey ice & tea",
+      "Antivist",
+      "nihilist blues",
+      "Can You Feel My Heart",
+      "Follow You"
+    ],
+    "encore": [
+      "Drown",
+      "medicine",
+      "Throne"
+    ]
+  },
+  "15.10.2022|Anacondaz": {
+    "songs": [
+      "Ni kapli ne bolno",
+      "Spasi, no ne sokhraniai",
+      "Besit",
+      "Kogda-nibud",
+      "Mama, ia liubliu",
+      "SOS",
+      "Devochka-dengi",
+      "Serym",
+      "Dubak",
+      "BDSM",
+      "Mototsipl",
+      "Smotri na menia",
+      "Kaberne",
+      "Ty znaesh, kto on",
+      "Ukhodi",
+      "Khaos",
+      "Akule plevat",
+      "Pust oni umrut",
+      "Metafizika",
+      "Biorazlagaemy",
+      "Angel",
+      "Vsem pizdets",
+      "Siad mne na litso",
+      "Tvoemu novomu parniu",
+      "Nakhui tebia i tvoikh druzei"
+    ]
+  },
+  "10.04.2023|Stick To Your Guns": {
+    "songs": [
+      "Nobody",
+      "What Goes Around",
+      "Married to the Noise",
+      "Such Pain",
+      "Nothing You Can Do to Me",
+      "Weapon",
+      "Hush",
+      "Doomed by You",
+      "Empty Heads",
+      "Instruments of the End",
+      "The Suspend",
+      "Amber",
+      "Universal Language",
+      "We Still Believe",
+      "What Choice Did You Give Us?",
+      "Against Them All"
+    ]
+  },
+  "01.06.2023|Bring Me the Horizon, Spiritbox": {
+    "songs": [
+      "AmEN!",
+      "Teardrops",
+      "The House of Wolves",
+      "MANTRA",
+      "Dear Diary,",
+      "Parasite Eve",
+      "Shadow Moses",
+      "1x1",
+      "LosT",
+      "One Day the Only Butterflies Left Will Be in Your Chest As You March Towards Your Death",
+      "nihilist blues",
+      "DiE4u",
+      "Kingslayer",
+      "Drown"
+    ],
+    "encore": [
+      "Throne",
+      "Can You Feel My Heart"
+    ]
+  },
+  "06.07.2023|The Prodigy, Skrillex": {
+    "songs": [
+      "Breathe",
+      "Omen",
+      "Wild Frontier",
+      "Light Up the Sky",
+      "Everybody in the Place",
+      "Disrupt Ya Flow",
+      "Voodoo People",
+      "No Good (Start the Dance)",
+      "Their Law",
+      "Firestarter",
+      "Roadblox",
+      "Get Your Fight On",
+      "Need Some1",
+      "Poison",
+      "Smack My Bitch Up",
+      "Take Me to the Hospital",
+      "Invaders Must Die",
+      "We Live Forever",
+      "Out of Space"
+    ]
+  },
+  "17.09.2023|Blink-182, The Story So Far": {
+    "songs": [
+      "Anthem Part Two",
+      "The Rock Show",
+      "Family Reunion",
+      "Man Overboard",
+      "Feeling This",
+      "Reckless Abandon",
+      "Violence",
+      "Up All Night",
+      "Dysentery Gary",
+      "Dumpweed",
+      "EDGING",
+      "Aliens Exist",
+      "Blow Job",
+      "Cynical",
+      "Happy Holidays, You Bastard",
+      "Happy Holidays, You Bastard",
+      "Stay Together for the Kids",
+      "Always",
+      "Down",
+      "Bored to Death",
+      "I Miss You",
+      "Adam's Song",
+      "Ghost on the Dance Floor",
+      "What's My Age Again?",
+      "First Date",
+      "All the Small Things",
+      "Dammit"
+    ]
+  },
+  "23.09.2023|Noize MC": {
+    "songs": [
+      "Make Some Noize",
+      "Pesnya dlya radio",
+      "Palevo!",
+      "Zhizn' bez narkotikov",
+      "Instinkt",
+      "Stoletnyaya vojna",
+      "Iordan",
+      "Pustye mesta",
+      "Na Marse klassno",
+      "Voyadzher-1",
+      "Vselennaya beskonechna?",
+      "Zhvachka",
+      "Ustroi destroy",
+      "Rugan' iz-za steny",
+      "Grabli",
+      "Selma Lagerlöf",
+      "Koshka",
+      "Pesnya predatelya",
+      "Lyudi s avtomatami",
+      "Childfree",
+      "Miokard",
+      "Vudu",
+      "Strana dozhdei",
+      "Vsë kak u lyudei",
+      "Kooperativ \"Lebedinoe ozero\"",
+      "Iz okna",
+      "Vydykhai"
+    ],
+    "encore": [
+      "Moë more"
+    ]
+  },
+  "13.11.2023|Enter Shikari, Lake Malice": {
+    "songs": [
+      "(pls) set me on fire",
+      "Sssnakepit",
+      "Juggernauts",
+      "Anything Can Happen in the Next Half Hour...",
+      "Interlude 1",
+      "Labyrinth",
+      "A Kiss for the Whole World x",
+      "The Void Stares Back",
+      "Anaesthetist",
+      "Bloodshot",
+      "Arguing With Thermometers",
+      "satellites* *",
+      "Zzzonked",
+      "It Hurts",
+      "Havoc B",
+      "Bull",
+      "The Last Garrison",
+      "Sorry, You're Not a Winner"
+    ],
+    "encore": [
+      "System...",
+      "...Meltdown",
+      "Live Outside",
+      "{ The Dreamer's Hotel }"
+    ]
+  },
+  "24.05.2024|Pale Waves": {
+    "songs": [
+      "Jealousy",
+      "There's a Honey",
+      "Lies",
+      "You're So Vain",
+      "My Obsession",
+      "Perfume",
+      "Unwanted",
+      "Television Romance",
+      "Eighteen",
+      "Fall to Pieces",
+      "Change",
+      "She's My Religion"
+    ]
+  },
+  "13.06.2024|YUNGBLUD": {
+    "songs": [
+      "superdeadfriends",
+      "I Love You, Will You Marry Me",
+      "The Funeral",
+      "California",
+      "strawberry lipstick",
+      "fleabag",
+      "breakdown.",
+      "ice cream man",
+      "Anarchist",
+      "parents",
+      "When We Die (Can We Still Get High?)",
+      "Sex Not Violence",
+      "I Think I'm OKAY",
+      "Lowlife",
+      "god save me, but don't drown me out",
+      "Loner"
+    ]
+  },
+  "14.06.2024|The Smile": {
+    "songs": [
+      "Wall of Eyes",
+      "The Opposite",
+      "Speech Bubbles",
+      "A Hairdryer",
+      "Colours Fly",
+      "Skrting on the Surface",
+      "Instant Psalm",
+      "Thin Thing",
+      "Don't Get Me Started",
+      "Friend of a Friend",
+      "Zero Sum",
+      "Read the Room",
+      "We Don't Know What Tomorrow Brings",
+      "Teleharmonic",
+      "Pana-Vision",
+      "Under Our Pillows",
+      "You Will Never Work in Television Again",
+      "Bending Hectic"
+    ],
+    "encore": [
+      "The Same",
+      "The Smoke",
+      "FeelingPulledApartByHorses",
+      "You Know Me!"
+    ]
+  },
+  "25.06.2024|Bombay Bicycle Club": {
+    "songs": [
+      "How Can You Swallow So Much Sleep",
+      "I Want to Be Your Only Pet",
+      "Dust on the Ground",
+      "Overdone",
+      "Feel",
+      "Tekken 2",
+      "Lights Out, Words Gone",
+      "Luna",
+      "Evening/Morning",
+      "Diving",
+      "Everything Else Has Gone Wrong",
+      "Eat, Sleep, Wake (Nothing but You)",
+      "So Long, See You Tomorrow",
+      "Carry Me",
+      "Meditate",
+      "Always Like This"
+    ],
+    "encore": [
+      "What If",
+      "Shuffle"
+    ]
+  },
+  "29.06.2024|Green Day, Maid of Ace, Nothing But Thieves": {
+    "songs": [
+      "The American Dream Is Killing Me",
+      "Burnout",
+      "Having a Blast",
+      "Chump",
+      "Longview",
+      "Welcome to Paradise",
+      "Pulling Teeth",
+      "Basket Case",
+      "She",
+      "Sassafras Roots",
+      "When I Come Around",
+      "Coming Clean",
+      "Emenius Sleepus",
+      "In the End",
+      "F.O.D.",
+      "All by Myself",
+      "Know Your Enemy",
+      "Look Ma, No Brains!",
+      "One Eyed Bastard",
+      "Dilemma",
+      "Minority",
+      "Brain Stew",
+      "American Idiot",
+      "Jesus of Suburbia",
+      "Holiday",
+      "Boulevard of Broken Dreams",
+      "Are We the Waiting",
+      "St. Jimmy",
+      "Give Me Novacaine",
+      "She's a Rebel",
+      "Extraordinary Girl",
+      "Letterbomb",
+      "Wake Me Up When September Ends",
+      "Homecoming",
+      "Whatsername",
+      "Bobby Sox"
+    ],
+    "encore": [
+      "Good Riddance (Time of Your Life)"
+    ]
+  },
+  "11.08.2024|Korn, Loathe, Spiritbox, WARGASM (UK)": {
+    "songs": [
+      "Rotting in Vain",
+      "Here to Stay",
+      "A.D.I.D.A.S.",
+      "Clown",
+      "Start the Healing",
+      "Good God",
+      "Drum Solo",
+      "Blind",
+      "Got the Life",
+      "Falling Away From Me",
+      "Coming Undone",
+      "Somebody Someone",
+      "Y'All Want a Single"
+    ],
+    "encore": [
+      "Shoots and Ladders",
+      "Twist",
+      "Divine",
+      "Freak on a Leash"
+    ]
+  },
+  "17.08.2024|Ed Sheeran": {
+    "songs": [
+      "Castle on the Hill",
+      "BLOW",
+      "Shivers",
+      "The A Team",
+      "Don't / Nina",
+      "Lego House",
+      "Dive",
+      "Eyes Closed",
+      "Boat",
+      "Give Me Love",
+      "You Are the Reason",
+      "Take Me Back to London / River / Cross Me / Peru / Beautiful People / South of the Border / Own It / I Don't Care",
+      "Overpass Graffiti",
+      "Galway Girl",
+      "Thinking Out Loud",
+      "Love Yourself",
+      "Sing",
+      "Happier",
+      "Photograph",
+      "Tenerife Sea",
+      "Perfect",
+      "Bloodstream",
+      "Afterglow"
+    ],
+    "encore": [
+      "You Need Me, I Don't Need You",
+      "Shape of You",
+      "Bad Habits"
+    ]
+  },
   "22.08.2024|Coldplay": {
-    "note": "Стадион в браслетах — кажется, это никогда не перестанет работать. Спели 'Viva la Vida' — все 50 тысяч."
+    "note": "Стадион в браслетах — кажется, это никогда не перестанет работать. Спели 'Viva la Vida' — все 50 тысяч.",
+    "songs": [
+      "Higher Power",
+      "Adventure of a Lifetime",
+      "Paradise",
+      "The Scientist",
+      "Viva la Vida",
+      "Hymn for the Weekend",
+      "Don't Panic",
+      "God Put a Smile Upon Your Face",
+      "Yellow",
+      "Human Heart",
+      "People of the Pride",
+      "Clocks",
+      "Infinity Sign",
+      "Something Just Like This",
+      "My Universe",
+      "A Sky Full of Stars",
+      "Sparks",
+      "The Jumbotron Song",
+      "Fix You",
+      "GOOD FEELiNGS",
+      "feelslikeimfallinginlove"
+    ]
+  },
+  "28.08.2024|Editors": {
+    "songs": [
+      "Strawberry Lemonade",
+      "An End Has a Start",
+      "Sugar",
+      "Bones",
+      "Eat Raw Meat = Blood Drool",
+      "Karma Climb",
+      "A Ton of Love",
+      "The Weight of the World",
+      "Heart Attack",
+      "Picturesque",
+      "Killer",
+      "Munich",
+      "Lights",
+      "Smokers Outside the Hospital Doors",
+      "Ocean of Night"
+    ],
+    "encore": [
+      "The Racing Rats",
+      "Bricks and Mortar",
+      "Papillon"
+    ]
+  },
+  "11.10.2024|Thirty Seconds to Mars": {
+    "songs": [
+      "Up in the Air",
+      "Kings and Queens",
+      "Walk on Water",
+      "Rescue Me",
+      "Seasons",
+      "Hail to the Victor",
+      "Hurricane",
+      "Get Up Kid",
+      "This Is War",
+      "Remedy",
+      "Alibi",
+      "A Beautiful Lie",
+      "Stay",
+      "From Yesterday",
+      "Attack",
+      "Stuck",
+      "The Kill (Bury Me)",
+      "Closer to the Edge"
+    ]
+  },
+  "02.11.2024|The Story So Far, Angel Dust": {
+    "songs": [
+      "Big Blind",
+      "The Glass",
+      "Out of It",
+      "High Regard",
+      "All This Time",
+      "Watch You Go",
+      "Letterman",
+      "Proper Dose",
+      "Solo",
+      "Nothing to Say",
+      "Keep You Around",
+      "Upside Down",
+      "Keep This Up",
+      "Roam",
+      "White Shores",
+      "Nerve"
+    ]
+  },
+  "12.11.2024|Sum 41, Neck Deep": {
+    "songs": [
+      "Motivation",
+      "The Hell Song",
+      "Over My Head (Better Off Dead)",
+      "No Reason",
+      "Out for Blood",
+      "War",
+      "Underclass Hero",
+      "Noots",
+      "Landmines",
+      "Dopamine",
+      "Raining Blood",
+      "Master of Puppets",
+      "We're All to Blame",
+      "Some Say",
+      "Screaming Bloody Murder",
+      "Walking Disaster",
+      "With Me",
+      "Makes No Difference",
+      "My Direction / No Brains / All Messed Up",
+      "Drum Solo",
+      "Preparasi a salire",
+      "Rise Up",
+      "Pieces",
+      "Fat Lip",
+      "Still Waiting"
+    ],
+    "encore": [
+      "Summer",
+      "Waiting on a Twist of Fate",
+      "In Too Deep",
+      "So Long Goodbye"
+    ]
+  },
+  "13.11.2024|Sleep Token, Bilmuri": {
+    "songs": [
+      "The Night Does Not Belong to God",
+      "The Offering",
+      "Dark Signs",
+      "Higher",
+      "Atlantic",
+      "Hypnosis",
+      "Like That",
+      "Alkaline",
+      "Missing Limbs",
+      "Chokehold",
+      "The Summoning",
+      "Granite",
+      "Rain",
+      "Ascensionism",
+      "Take Me Back to Eden",
+      "Euclid"
+    ]
+  },
+  "12.12.2024|Dying Fetus, Chelsea Grin, Despised Icon": {
+    "songs": [
+      "From Womb to Waste",
+      "Unbridled Fury",
+      "Weaken the Structure",
+      "In the Trenches",
+      "Compulsion for Cruelty",
+      "Intentional Manslaughter",
+      "Devout Atrocity",
+      "Raised in Victory / Razed in Defeat",
+      "Wrong One to Fuck With",
+      "Throw Them in the Van",
+      "Grotesque Impalement",
+      "Subjected to a Beating"
+    ]
+  },
+  "24.05.2025|Born of Osiris": {
+    "songs": [
+      "Open Arms to Damnation",
+      "Bow Down",
+      "Elevate",
+      "A Mind Short Circuiting",
+      "Divergency",
+      "White Nile",
+      "Empires Erased",
+      "In Desolation",
+      "Through Shadows",
+      "Ascension",
+      "Torchbearer",
+      "Abstract Art",
+      "Brace Legs",
+      "The War That You Are",
+      "Rosecrance"
+    ],
+    "encore": [
+      "Machine"
+    ]
+  },
+  "16.06.2025|A Day To Remember, Polaris": {
+    "songs": [
+      "The Downfall of Us All",
+      "I'm Made of Wax, Larry, What Are You Made Of?",
+      "2nd Sucks",
+      "Right Back at It Again",
+      "Bad Blood",
+      "Paranoia",
+      "To the Death",
+      "Rescue Me",
+      "Have Faith in Me",
+      "Since U Been Gone",
+      "All My Friends",
+      "You Be Tails, I'll Be Sonic",
+      "Mr. Highway's Thinking About the End",
+      "Resentment",
+      "Mindreader",
+      "LeBron",
+      "Miracle",
+      "Sometimes You're the Hammer, Sometimes You're the Nail",
+      "All I Want"
+    ],
+    "encore": [
+      "If It Means a Lot to You",
+      "Flowers",
+      "All Signs Point to Lauderdale"
+    ]
   },
   "11.08.2025|HANABIE., Within Destruction": {
     "songs": [
@@ -14,6 +1490,47 @@
       "We Love Sweets"
     ],
     "note": "Первый раз видел Hanabie — невероятная энергия, фото не передают."
+  },
+  "30.10.2025|Enter Shikari": {
+    "songs": [
+      "Bloodshot",
+      "{ The Dreamer's Hotel }",
+      "Anaesthetist",
+      "Live Outside",
+      "satellites* *",
+      "THE GREAT UNKNOWN",
+      "Juggernauts",
+      "Arguing With Thermometers",
+      "Destabilise",
+      "Sssnakepit",
+      "Mothership",
+      "Jailbreak",
+      "Rabble Rouser",
+      "Havoc B",
+      "Sorry, You're Not a Winner",
+      "The Last Garrison",
+      "...Meltdown",
+      "A Kiss for the Whole World x"
+    ]
+  },
+  "14.11.2025|The Plot In You, Saosin, Currents, Cane Hill": {
+    "songs": [
+      "Don't Look Away",
+      "Divide",
+      "Pretend",
+      "Paradigm",
+      "THE ONE YOU LOVED",
+      "Face Me",
+      "NOT JUST BREATHING",
+      "Been Here Before",
+      "Silence",
+      "Forgotten",
+      "Spare Me",
+      "Closure",
+      "Time Changes Everything",
+      "Left Behind",
+      "FEEL NOTHING"
+    ]
   },
   "17.11.2025|Radiohead": {
     "songs": [
@@ -65,8 +1582,6 @@
       "Animals"
     ]
   },
-  "05.02.2026|Jane Air": {},
-  "18.02.2026|Anacondaz": {},
   "22.03.2026|Poppy, Ocean Grove, Fox Lake": {
     "songs": [
       "Bruised Sky",
@@ -88,7 +1603,6 @@
       "new way out"
     ]
   },
-  "06.05.2026|Anacondaz": {},
   "06.06.2026|Max Korzh": {
     "songs": [
       "Chto Ty Nesesh?",
@@ -171,7 +1685,6 @@
     ],
     "encore": []
   },
-  "23.07.2026|House of Protection": {},
   "14.08.2026|Bring Me the Horizon": {
     "songs": [
       "Dehumanized",
