@@ -1,8 +1,8 @@
 import { getAllConcerts } from "@/lib/concerts";
-import { ConcertArchiveSwiss } from "@/components/ConcertArchiveSwiss";
-import "./swiss.css";
+import { ConcertArchiveSoft } from "@/components/ConcertArchiveSoft";
+import "./soft.css";
 
 export default function Home() {
   const concerts = getAllConcerts();
-  return <ConcertArchiveSwiss concerts={concerts} />;
+  return <ConcertArchiveSoft concerts={concerts} />;
 }

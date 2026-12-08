@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Roboto, Inter_Tight, JetBrains_Mono } from "next/font/google";
+import { Roboto, Inter, Inter_Tight, JetBrains_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 
 import "./globals.css";
@@ -8,6 +8,12 @@ const roboto = Roboto({
   variable: "--roboto",
   subsets: ["latin"],
   weight: ["400", "700"],
+  display: "swap",
+});
+
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin", "cyrillic"],
   display: "swap",
 });
 
@@ -46,7 +52,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-theme="light">
-      <body className={`${roboto.variable} ${interTight.variable} ${jetbrainsMono.variable} antialiased`}>
+      <body className={`${roboto.variable} ${inter.variable} ${interTight.variable} ${jetbrainsMono.variable} antialiased`}>
         {children}
         <Analytics />
       </body>

@@ -1,4 +1,5 @@
 "use client";
+/* eslint-disable react-hooks/set-state-in-effect -- legacy component, no longer used by any page */
 
 import { useState, useMemo, useEffect } from "react";
 import { Concert } from "@/types";
