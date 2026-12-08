@@ -14,7 +14,7 @@ function splitArtists(artistStr: string): string[] {
 }
 
 function isFestival(concert: Concert): boolean {
-  return /festival/i.test(concert.artist) || /festival/i.test(concert.venue ?? '');
+  return !!concert.festival;
 }
 
 function getCity(location: string): string {

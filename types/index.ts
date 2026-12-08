@@ -33,5 +33,7 @@ export interface Concert {
   date: string;
   location: string;
   venue?: string;
+  /** Show was part of a festival (Sziget, Exit, Slam Dunk…). */
+  festival?: boolean;
   setlistUrl?: string;
 }

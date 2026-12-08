@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
-import { ArrowUpRight, Check, ChevronLeft, ChevronRight, CircleAlert, Download, ListMusic, LogOut, PencilLine, Plus, Search, X } from "lucide-react";
+import { ArrowUpRight, Check, ChevronLeft, ChevronRight, CircleAlert, Download, ListMusic, LogOut, PencilLine, Plus, Search, Tent, X } from "lucide-react";
 import { SoftHeader } from "@/components/SoftHeader";
 import { Combobox } from "@/components/Combobox";
 import type { Concert } from "@/types";
@@ -10,6 +10,7 @@ import type { SetlistEntry } from "@/lib/setlists";
 type Data = { concerts: Concert[]; setlists: Record<string, SetlistEntry> };
 type Form = Required<Pick<Concert, "date" | "artist" | "location">> & {
   venue: string;
+  festival: boolean;
   setlistUrl: string;
   songs: string;
   encore: string;
@@ -19,7 +20,7 @@ type Form = Required<Pick<Concert, "date" | "artist" | "location">> & {
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const keyOf = (c: Pick<Concert, "date" | "artist">) => `${c.date}|${c.artist}`;
 const iso = (d: string) => d.split(".").reverse().join("-");
-const empty: Form = { date: "", artist: "", location: "", venue: "", setlistUrl: "", songs: "", encore: "", note: "" };
+const empty: Form = { date: "", artist: "", location: "", venue: "", festival: false, setlistUrl: "", songs: "", encore: "", note: "" };
 const lines = (s: string) => s.split("\n").map((l) => l.trim()).filter(Boolean);
 const longDate = (d: string) =>
   /^\d{2}\.\d{2}\.\d{4}$/.test(d)
@@ -29,7 +30,7 @@ const longDate = (d: string) =>
 function toForm(c: Concert, s?: SetlistEntry): Form {
   return {
     date: c.date, artist: c.artist, location: c.location,
-    venue: c.venue ?? "", setlistUrl: c.setlistUrl ?? "",
+    venue: c.venue ?? "", festival: !!c.festival, setlistUrl: c.setlistUrl ?? "",
     songs: (s?.songs ?? []).join("\n"), encore: (s?.encore ?? []).join("\n"), note: s?.note ?? "",
   };
 }
@@ -102,7 +103,7 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         originalKey: selected,
-        concert: { date: form.date, artist: form.artist, location: form.location, venue: form.venue, setlistUrl: form.setlistUrl },
+        concert: { date: form.date, artist: form.artist, location: form.location, venue: form.venue, festival: form.festival, setlistUrl: form.setlistUrl },
         setlist: { songs: lines(form.songs), encore: lines(form.encore), note: form.note },
       }),
     });
@@ -190,6 +191,7 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
                       <span className="venue">{[c.venue, c.location.split(",")[0]].filter(Boolean).join(" · ")}</span>
                     </span>
                     <span className="flags">
+                      {c.festival && <Tent size={16} className="fest" aria-label="Фестиваль" />}
                       {s?.songs?.length ? <ListMusic size={16} aria-label="Сет-лист" /> : c.setlistUrl ? <ArrowUpRight size={16} className="muted" aria-label="Ссылка" /> : null}
                       {s?.note && <PencilLine size={16} aria-label="Заметка" />}
                       <ChevronRight size={18} className="chev" aria-hidden />
@@ -240,6 +242,17 @@ export function AdminPanel({ initial, local }: { initial: Data; local: boolean }
               createLabel="Новый город"
             />
           </div>
+
+          <label className="admin-group admin-switch">
+            <span>
+              <Tent size={18} aria-hidden />
+              <span className="admin-switch-text">
+                Фестиваль
+                <small>Помечается на сайте отдельной плашкой</small>
+              </span>
+            </span>
+            <input type="checkbox" role="switch" checked={form.festival} onChange={(e) => setForm((f) => ({ ...f, festival: e.target.checked }))} />
+          </label>
 
           <div className="admin-group admin-link">
             <label>

@@ -248,7 +248,8 @@
     "date": "24.03.2018",
     "artist": "Маятник Фуко Festival",
     "location": "Saint-Petersburg, Russia",
-    "venue": "Yubileyniy"
+    "venue": "Yubileyniy",
+    "festival": true
   },
   {
     "date": "02.04.2018",
@@ -267,13 +268,15 @@
     "date": "05.08.2018",
     "artist": "Rhymes Festival",
     "location": "Saint-Petersburg, Russia",
-    "venue": "A2"
+    "venue": "A2",
+    "festival": true
   },
   {
     "date": "25.08.2018",
     "artist": "Маятник Фуко Festival",
     "location": "Saint-Petersburg, Russia",
-    "venue": ""
+    "venue": "",
+    "festival": true
   },
   {
     "date": "04.12.2018",
@@ -491,6 +494,7 @@
     "artist": "The Prodigy, Skrillex",
     "location": "Novi Sad, Serbia",
     "venue": "Exit Festival",
+    "festival": true,
     "setlistUrl": "https://www.setlist.fm/setlist/the-prodigy/2023/petrovaradin-novi-sad-serbia-6ba7d6f6.html"
   },
   {
@@ -538,7 +542,8 @@
     "date": "25.05.2024",
     "artist": "Slam Dunk Festival (South)",
     "location": "Hatfield, UK",
-    "venue": "Hatfield Park"
+    "venue": "Hatfield Park",
+    "festival": true
   },
   {
     "date": "13.06.2024",
@@ -572,7 +577,8 @@
     "date": "13.07.2024",
     "artist": "Tom Morello",
     "location": "Novi Sad, Serbia",
-    "venue": "Exit Festival"
+    "venue": "Exit Festival",
+    "festival": true
   },
   {
     "date": "11.08.2024",
@@ -746,6 +752,7 @@
     "artist": "Bring Me the Horizon",
     "location": "Budapest, Hungary",
     "venue": "Sziget",
+    "festival": true,
     "setlistUrl": "https://www.setlist.fm/setlist/bring-me-the-horizon/2026/obudai-sziget-budapest-hungary-1b4b9100.html"
   },
   {

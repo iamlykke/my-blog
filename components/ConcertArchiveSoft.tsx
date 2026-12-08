@@ -14,7 +14,6 @@ const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Frida
 const splitArtists = (s: string) => s.split(",").map((x) => x.trim());
 const getCity = (l: string) => l.split(",")[0].trim();
 const getCountry = (l: string) => l.split(",").at(-1)!.trim();
-const isFestival = (c: Concert) => /festival/i.test(c.artist) || /festival/i.test(c.venue ?? "");
 const toDate = (d: string) => new Date(`${toIso(d)}T00:00:00`);
 
 type View = "all" | number;
@@ -48,7 +47,7 @@ function ShowRow({ concert, today }: { concert: Concert; today: string }) {
 
   const content = (
     <>
-      <div className={`soft-date ${upcoming ? "up" : ""}`}>
+      <div className={`soft-date ${upcoming ? "up" : ""} ${concert.festival ? "fest" : ""}`}>
         <span className="day">{d}</span>
         <span className="mon">{MONTHS[parseInt(m, 10) - 1]}</span>
       </div>
@@ -63,8 +62,8 @@ function ShowRow({ concert, today }: { concert: Concert; today: string }) {
           <span className="country">{getCountry(concert.location)}</span>
         </div>
       </div>
+      {concert.festival && <span className="soft-tag fest">Festival</span>}
       {upcoming && <span className="soft-tag up">Upcoming</span>}
-      {!upcoming && isFestival(concert) && <span className="soft-tag">Festival</span>}
       {canExpand && <span className="soft-tag">Setlist</span>}
       {canExpand && <ChevronRight size={20} className={`soft-chev ${open ? "open" : ""}`} aria-hidden />}
     </>

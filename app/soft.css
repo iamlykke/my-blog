@@ -248,6 +248,9 @@ button.soft-show-row:hover, a.soft-show-row:hover { background: #fafafa; }
 .soft-meta .country::before { content: "·"; margin-right: 6px; }
 .soft-tag { padding: 6px 12px; border-radius: 999px; background: var(--bg); color: var(--muted); font-size: 13px; font-weight: 500; flex: none; }
 .soft-tag.up { background: var(--accent-soft); color: var(--accent); }
+.soft-tag.fest { background: var(--text); color: #fff; }
+.soft-date.fest { background: var(--text); color: #fff; }
+.soft-date.fest .mon { color: #a1a1aa; }
 .soft-chev { color: var(--faint); flex: none; transition: transform .2s; }
 .soft-chev.open { transform: rotate(90deg); }
 

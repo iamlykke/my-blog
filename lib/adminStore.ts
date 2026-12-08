@@ -105,6 +105,7 @@ export async function saveConcert(originalKey: string | null, concert: Concert, 
     artist: concert.artist.trim(),
     location: concert.location.trim(),
     ...(concert.venue?.trim() ? { venue: concert.venue.trim() } : {}),
+    ...(concert.festival ? { festival: true } : {}),
     ...(concert.setlistUrl?.trim() ? { setlistUrl: concert.setlistUrl.trim() } : {}),
   };
 
