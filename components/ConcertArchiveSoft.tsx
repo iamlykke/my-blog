@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { ArrowUpRight, CalendarPlus, ChevronLeft, ChevronRight, MapPin, Search } from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight, MapPin, Search } from "lucide-react";
 import { Concert } from "@/types";
 import { toIso } from "@/lib/concerts";
 import { getNote, getSetlist } from "@/lib/setlists";
@@ -35,19 +35,6 @@ function relativeLabel(days: number) {
   if (days < 45) return `in ${days} days`;
   const months = Math.round(days / 30);
   return `in ${months} month${months === 1 ? "" : "s"}`;
-}
-
-function icsHref(c: Concert) {
-  const iso = toIso(c.date).replaceAll("-", "");
-  const end = new Date(toDate(c.date).getTime() + 86400000).toISOString().slice(0, 10).replaceAll("-", "");
-  const body = [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Lykke//Concerts//EN", "BEGIN:VEVENT",
-    `UID:${iso}-${c.artist.replace(/\W+/g, "")}@lykke`,
-    `DTSTART;VALUE=DATE:${iso}`, `DTEND;VALUE=DATE:${end}`,
-    `SUMMARY:${c.artist}`, `LOCATION:${[c.venue, c.location].filter(Boolean).join(", ")}`,
-    "END:VEVENT", "END:VCALENDAR",
-  ].join("\r\n");
-  return `data:text/calendar;charset=utf-8,${encodeURIComponent(body)}`;
 }
 
 function ShowRow({ concert, today }: { concert: Concert; today: string }) {
@@ -248,12 +235,6 @@ export function ConcertArchiveSoft({ concerts }: { concerts: Concert[] }) {
 
       <section className="soft-hero" id="hero">
         <div className="soft-hero-text">
-          {next && (
-            <span className="soft-pill">
-              <span className="soft-dot sm" />
-              Next show {relativeLabel(nextDays)}
-            </span>
-          )}
           <h1>Concerts</h1>
           <p>Live-music log, {minYear} — {maxYear}. Every show I’ve been to.</p>
         </div>
@@ -262,7 +243,6 @@ export function ConcertArchiveSoft({ concerts }: { concerts: Concert[] }) {
             [stats.total, "Shows", true],
             [stats.cities, "Cities"],
             [stats.countries, "Countries"],
-            [stats.upcoming, "Upcoming"],
           ].map(([v, l, a]) => (
             <div key={String(l)} className={`soft-stat ${a ? "accent" : ""}`}>
               <dd>{v}</dd>
@@ -274,10 +254,6 @@ export function ConcertArchiveSoft({ concerts }: { concerts: Concert[] }) {
 
       {next && !filtering && (
         <section className="soft-next" id="next-show" aria-label="Next show">
-          <div className="soft-next-label">
-            <span className="soft-pill dark"><span className="soft-dot sm" />Next show</span>
-            <span className="muted">{relativeLabel(nextDays)}</span>
-          </div>
           <div className="soft-next-date">
             <span className="big">{next.date.slice(0, 5)}</span>
             <span className="muted">{next.date.slice(6)} · {WEEKDAYS[toDate(next.date).getDay()]}</span>
@@ -286,10 +262,10 @@ export function ConcertArchiveSoft({ concerts }: { concerts: Concert[] }) {
             <h2>{next.artist}</h2>
             <span className="muted">{[next.venue, next.location].filter(Boolean).join(" — ")}</span>
           </div>
-          <a className="soft-next-btn" href={icsHref(next)} download={`${next.artist}.ics`}>
-            <CalendarPlus size={16} aria-hidden />
-            Add to calendar
-          </a>
+          <span className="soft-next-badge">
+            <span className="soft-dot sm" />
+            Next show<span className="when">{relativeLabel(nextDays)}</span>
+          </span>
         </section>
       )}
 
