@@ -39,9 +39,11 @@ function relativeLabel(days: number) {
 
 function ShowRow({ concert, today }: { concert: Concert; today: string }) {
   const [open, setOpen] = useState(false);
-  const [d, m] = concert.date.split(".");
+  const [d, m, y] = concert.date.split(".");
   const [main, ...support] = splitArtists(concert.artist);
   const upcoming = toIso(concert.date) >= today;
+  // Upcoming shows sit above the year sections, so mark ones outside the current year
+  const yearMark = upcoming && y !== today.slice(0, 4) ? ` ’${y.slice(2)}` : "";
   const setlist = getSetlist(concert.date, concert.artist);
   const note = getNote(concert.date, concert.artist) || setlist?.note;
   const canExpand = !upcoming && !!setlist;
@@ -50,7 +52,7 @@ function ShowRow({ concert, today }: { concert: Concert; today: string }) {
     <>
       <div className={`soft-date ${upcoming ? "up" : ""} ${concert.festival ? "fest" : ""}`}>
         <span className="day">{d}</span>
-        <span className="mon">{MONTHS[parseInt(m, 10) - 1]}</span>
+        <span className="mon">{MONTHS[parseInt(m, 10) - 1]}{yearMark}</span>
       </div>
       <div className="soft-info">
         <div className="soft-artist">
