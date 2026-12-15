@@ -8,6 +8,7 @@ const NAV = {
   pages: [
     { label: "Concerts", href: "/" },
     { label: "Map", href: "/map" },
+    { label: "Stats", href: "/stats" },
   ],
   external: [
     { label: "Vinyl", href: "https://roundnsquare.club/lykke" },
