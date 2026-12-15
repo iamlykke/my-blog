@@ -7,6 +7,7 @@ import { toIso } from "@/lib/concerts";
 import { getNote, getSetlist } from "@/lib/setlists";
 import { SoftSelect } from "@/components/SoftSelect";
 import { SoftHeader } from "@/components/SoftHeader";
+import { useLocalToday } from "@/lib/useLocalToday";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -174,8 +175,9 @@ function YearStrip({ items, active, onSelect }: { items: View[]; active: View; o
   );
 }
 
-export function ConcertArchiveSoft({ concerts }: { concerts: Concert[] }) {
-  const today = new Date().toISOString().split("T")[0];
+export function ConcertArchiveSoft({ concerts, serverToday }: { concerts: Concert[]; serverToday: string }) {
+  // Picked on the client: once a show's day is over, the next one takes its place without a redeploy.
+  const today = useLocalToday(serverToday);
 
   const { upcoming, byYear, years, cities, artists, stats } = useMemo(() => {
     const upcoming = concerts.filter((c) => toIso(c.date) >= today)
@@ -231,8 +233,8 @@ export function ConcertArchiveSoft({ concerts }: { concerts: Concert[] }) {
 
   const next = upcoming[0];
   const nextDays = next ? daysUntil(next.date, today) : 0;
-  const minYear = years.at(-1) ?? new Date().getFullYear();
-  const maxYear = new Date().getFullYear();
+  const maxYear = +today.slice(0, 4);
+  const minYear = years.at(-1) ?? maxYear;
 
   return (
     <div className="soft">
@@ -256,6 +258,15 @@ export function ConcertArchiveSoft({ concerts }: { concerts: Concert[] }) {
           ))}
         </dl>
       </section>
+
+      {!next && !filtering && (
+        <section className="soft-next" id="next-show" aria-label="Next show">
+          <div className="soft-next-info">
+            <h2>No upcoming shows</h2>
+            <span className="muted">The next one will show up here as soon as it’s booked.</span>
+          </div>
+        </section>
+      )}
 
       {next && !filtering && (
         <section className="soft-next" id="next-show" aria-label="Next show">

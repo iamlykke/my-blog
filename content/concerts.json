@@ -781,5 +781,17 @@
     "artist": "Anacondaz",
     "location": "Belgrade, Serbia",
     "venue": "Zappa Barka"
+  },
+  {
+    "date": "06.06.2027",
+    "artist": "Enter Shikari",
+    "location": "Budapest, Hungary",
+    "venue": "Budapest Park"
+  },
+  {
+    "date": "13.06.2027",
+    "artist": "Silverstein",
+    "location": "Budapest, Hungary",
+    "venue": "Budapest Park"
   }
 ]
