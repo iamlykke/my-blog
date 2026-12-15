@@ -37,13 +37,13 @@ function relativeLabel(days: number) {
   return `in ${months} month${months === 1 ? "" : "s"}`;
 }
 
-function ShowRow({ concert, today }: { concert: Concert; today: string }) {
+function ShowRow({ concert, today, withYear }: { concert: Concert; today: string; withYear?: boolean }) {
   const [open, setOpen] = useState(false);
   const [d, m, y] = concert.date.split(".");
   const [main, ...support] = splitArtists(concert.artist);
   const upcoming = toIso(concert.date) >= today;
-  // Upcoming shows sit above the year sections, so mark ones outside the current year
-  const yearMark = upcoming && y !== today.slice(0, 4) ? ` ’${y.slice(2)}` : "";
+  // Rows outside a year section (search results, upcoming in another year) need the year spelled out
+  const yearMark = withYear || (upcoming && y !== today.slice(0, 4)) ? ` ’${y.slice(2)}` : "";
   const setlist = getSetlist(concert.date, concert.artist);
   const note = getNote(concert.date, concert.artist) || setlist?.note;
   const canExpand = !upcoming && !!setlist;
@@ -261,7 +261,7 @@ export function ConcertArchiveSoft({ concerts, serverToday }: { concerts: Concer
         </dl>
       </section>
 
-      {!next && !filtering && (
+      {!next && (
         <section className="soft-next" id="next-show" aria-label="Next show">
           <div className="soft-next-info">
             <h2>No upcoming shows</h2>
@@ -270,7 +270,7 @@ export function ConcertArchiveSoft({ concerts, serverToday }: { concerts: Concer
         </section>
       )}
 
-      {next && !filtering && (
+      {next && (
         <section className="soft-next" id="next-show" aria-label="Next show">
           <div className="soft-next-date">
             <span className="big">{next.date.slice(0, 5)}</span>
@@ -314,7 +314,7 @@ export function ConcertArchiveSoft({ concerts, serverToday }: { concerts: Concer
               <span>{s.items.length} show{s.items.length === 1 ? "" : "s"}</span>
             </header>
             {s.items.length ? (
-              <ul>{s.items.map((c, i) => <ShowRow key={`${c.date}|${c.artist}|${i}`} concert={c} today={today} />)}</ul>
+              <ul>{s.items.map((c, i) => <ShowRow key={`${c.date}|${c.artist}|${i}`} concert={c} today={today} withYear={filtering} />)}</ul>
             ) : (
               <p className="soft-empty">Nothing found.</p>
             )}
